@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
+import { MusicSwitch } from './MusicToggle.tsx';
 import { xpToReach } from '../core/progression.ts';
 import type { Band } from '../core/types.ts';
 import { pad, roomActions } from '../game/input.ts';
@@ -57,6 +58,7 @@ function Settings({ onClose }: { onClose: () => void }) {
     <div className="pointer-events-auto absolute inset-0 flex items-center justify-center bg-black/50 p-3" role="dialog" aria-label="Settings">
       <div className="panel flex max-h-full w-[min(32rem,100%)] flex-col gap-3 overflow-auto p-5">
         <h2 className="text-3xl font-bold">Settings</h2>
+        <MusicSwitch />
         <label className="flex min-h-12 items-center gap-3 text-xl">
           <input type="checkbox" className="h-7 w-7" checked={s.settings.readAloud} onChange={(e) => set({ readAloud: e.target.checked })} />
           Read questions and talk aloud automatically

@@ -1,4 +1,5 @@
 import { lazy, Suspense, useState } from 'react';
+import { MusicButton } from './MusicToggle.tsx';
 import { useSave } from '../state/save.ts';
 import { useSession } from '../state/session.ts';
 
@@ -18,7 +19,8 @@ export function Title({ onNew }: { onNew: (slot: number) => void }) {
     s.go({ kind: 'room', zone: 'ledgerhold', entry: 'arrival' });
   };
   return (
-    <div className="flex h-full flex-col items-center justify-center gap-5 p-4">
+    <div className="relative flex h-full flex-col items-center justify-center gap-5 p-4">
+      <MusicButton />
       <div className="panel px-8 py-4 text-center">
         <h1 className="m-0">
           <img src={`${import.meta.env.BASE_URL}brand/make-bank-logo.webp`} alt="Make Bank" width={800} height={349} className="mx-auto h-auto w-[min(26rem,80vw)]" />

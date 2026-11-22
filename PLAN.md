@@ -1029,6 +1029,18 @@ wands and potions use emoji (no art generated). Bix's lines mention gear. The ba
 "Armor −N", "🪄 +N" and potions left. Save format v8 (`gear`) with a migration test; unit tests (buying,
 equipping, potion limit, armor and wand in battle, one potion per battle) and an e2e test.
 
+### Music (done 2026-11-21)
+
+Sathvik's own songs, made with Suno and downloaded by him (`public/music/`, AAC, about 3 MB):
+"Adventure Awaits" loops on the title screen and while exploring, the fight song loops in every
+monster and boss battle, and the victory song plays once on a win (silence after fainting until you
+leave). `src/music.ts` crossfades between them, loads each song only when it's first needed, starts
+after the first tap or key press (browsers block sound before that), drops to a quarter while text is
+read aloud, pauses when the tab is hidden, and follows a Music switch (in Settings and a 🔊 button
+on the title screen) kept on the device. Sound effects are still not in the game. E2E test
+`music.spec.ts` checks which song plays and that the switch turns it off.
+If the songs were made on Suno's free plan, its terms may limit use outside Suno: Sathvik to check.
+
 ## 12. The assets_v2 rebuild (started 2026-11-16)
 
 The pixel art is being replaced by the `assets_v2` set (bold vector cartoon, "Style A"). The prompt

@@ -23,6 +23,8 @@ updated at the end of every build phase.
 | The Stock Board: price model, made-up companies, blurbs and investing tips (`src/core/market.ts`, `src/ui/Market.tsx`) | **Claude Code**, at the student's request (2026-11-21); company text and tips are drafts | Asked for it, reviews the tips and the balance |
 | The Daily Wheel (prizes and odds, `src/core/wheel.ts`, `src/ui/Wheel.tsx`) | **Claude Code**, at the student's request (2026-11-21); prize amounts and odds are a draft | Asked for it, reviews the prizes |
 | Gear (armor, wands, potions: names, prices, strengths; `src/core/gear.ts`, the gear tab in `src/ui/Panels.tsx`) | **Claude Code**, at the student's request (2026-11-21); prices and strengths are drafts | Asked for it, reviews the balance |
+| Music: the songs (`public/music/`) | **Suno**, made by the student | Wrote the prompts and picked the songs |
+| Music player (`src/music.ts`, `src/ui/MusicToggle.tsx`) | **Claude Code**, at the student's request (2026-11-21) | Chose which song plays where |
 | Public-name word lists (`src/net/names.ts`) | **Claude Code**, drafted for student review | Reviews the words |
 | Emotes and preset phrases (`src/net/says.ts`) | **Claude Code**, drafted for student review | Reviews the wording |
 | Privacy policy and teacher notice (`public/privacy/`, `public/teacher-notice/`) | **Claude Code**, drafted for NHSQA to review; not legal advice | NHSQA reviews them (contact: nhsqa01@gmail.com) |

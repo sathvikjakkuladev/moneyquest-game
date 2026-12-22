@@ -108,10 +108,13 @@ export function Prompt() {
   const prompt = useSession((s) => s.prompt);
   const dialogue = useSession((s) => s.dialogue);
   if (!prompt || dialogue) return null;
+  // On touch screens the arrows sit bottom-left, so the button goes bottom-right, and there's no Space key.
+  const touch = typeof matchMedia !== 'undefined' && matchMedia('(pointer: coarse)').matches;
   return (
-    <div className="pointer-events-none absolute inset-x-0 bottom-3 flex justify-center">
-      <button className="btn pointer-events-auto flex items-center gap-2" onClick={() => roomActions.interact()}>
-        <kbd className="field px-1.5 text-lg">Space</kbd>{prompt}
+    <div className={`pointer-events-none absolute inset-x-0 bottom-3 flex ${touch ? 'justify-end pr-3' : 'justify-center'}`}>
+      <button className="btn pointer-events-auto flex max-w-[60%] items-center gap-2" onClick={() => roomActions.interact()}>
+        {!touch && <kbd className="field px-1.5 text-lg">Space</kbd>}
+        {prompt}
       </button>
     </div>
   );
@@ -121,7 +124,8 @@ export function Prompt() {
 export function DPad() {
   const touch = typeof matchMedia !== 'undefined' && matchMedia('(pointer: coarse)').matches;
   const dialogue = useSession((s) => s.dialogue);
-  if (!touch || dialogue) return null;
+  const panel = useSession((s) => s.panel);
+  if (!touch || dialogue || panel) return null;
   const hold = (dx: number, dy: number) => ({
     onPointerDown: (e: React.PointerEvent) => { (e.target as HTMLElement).setPointerCapture(e.pointerId); pad.dx = dx; pad.dy = dy; },
     onPointerUp: () => { pad.dx = 0; pad.dy = 0; },

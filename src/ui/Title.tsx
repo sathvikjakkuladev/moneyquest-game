@@ -19,7 +19,7 @@ export function Title({ onNew }: { onNew: (slot: number) => void }) {
     s.go({ kind: 'room', zone: 'ledgerhold', entry: 'arrival' });
   };
   return (
-    <div className="relative flex h-full flex-col items-center justify-center gap-5 p-4">
+    <div className="relative flex h-full flex-col items-center gap-5 overflow-y-auto p-4 [justify-content:safe_center]">
       <MusicButton />
       <div className="panel px-8 py-4 text-center">
         <h1 className="m-0">

@@ -1041,6 +1041,18 @@ on the title screen) kept on the device. Sound effects are still not in the game
 `music.spec.ts` checks which song plays and that the switch turns it off.
 If the songs were made on Suno's free plan, its terms may limit use outside Suno: Sathvik to check.
 
+### Phones (done 2026-12-22)
+
+Phones now get a layout of their own (`src/ui/useStage.ts`, `App.tsx`). Held sideways (the way to
+play), the canvas fills the screen and the menus, HUD, shop and battle cards are scaled down with CSS
+`zoom` to fit the short height (never below 62%); the arrows stay full size for thumbs, the action
+button moves to the bottom right with no "Space" label on touch screens, and the arrows hide while a
+panel is open. Held upright (narrower than 600 px), a "Turn your phone sideways" screen
+(`src/ui/RotatePrompt.tsx`) asks to rotate, with "Play upright anyway", which keeps the canvas on top
+and gives the menus the rest of the screen. iPads are unchanged. The title screen scrolls when it
+doesn't fit; the page uses `100dvh` and no double-tap zoom. E2E test `phone.spec.ts` checks both
+ways of holding the phone.
+
 ## 12. The assets_v2 rebuild (started 2026-11-16)
 
 The pixel art is being replaced by the `assets_v2` set (bold vector cartoon, "Style A"). The prompt

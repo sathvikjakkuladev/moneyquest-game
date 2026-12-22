@@ -14,6 +14,13 @@
 }
 
 html, body, #root { height: 100%; margin: 0; }
+/* Phones: fill the visible screen (not behind the address bar), no double-tap zoom or text resizing. */
+#root { height: 100dvh; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+.mq-game { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+@keyframes mq-rotate-phone { 0%, 30% { transform: rotate(0deg); } 60%, 100% { transform: rotate(90deg); } }
+.rotate-phone { animation: mq-rotate-phone 2.4s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) { .rotate-phone { animation: none; } }
 body { background: #1b1410; font-family: var(--font-game); font-size: 18px; color: var(--color-ink); overscroll-behavior: none; }
 /* Pixel art stays sharp even when the canvas has to be scaled by a non-integer (small windows). */
 canvas { display: block; }

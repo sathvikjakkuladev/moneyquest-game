@@ -1049,7 +1049,12 @@ play), the canvas fills the screen and the menus, HUD, shop and battle cards are
 button moves to the bottom right with no "Space" label on touch screens, and the arrows hide while a
 panel is open. Held upright (narrower than 600 px), a "Turn your phone sideways" screen
 (`src/ui/RotatePrompt.tsx`) asks to rotate, with "Play upright anyway", which keeps the canvas on top
-and gives the menus the rest of the screen. iPads are unchanged. The title screen scrolls when it
+and gives the menus the rest of the screen. iPads are unchanged. **Update (same day):** turning sideways is now required on phones (no
+"play upright" option, at the user's request: in India the game is mostly played on phones); the
+menus scale with a CSS transform instead of `zoom` so every browser draws them the same; where the
+browser allows it (Android Chrome) the rotate screen and Settings' Full screen button go full screen
+and lock the screen sideways; and a web manifest (`public/manifest.webmanifest`, icons in
+`public/brand/`) makes "Add to Home Screen" open the game full screen and sideways. The title screen scrolls when it
 doesn't fit; the page uses `100dvh` and no double-tap zoom. E2E test `phone.spec.ts` checks both
 ways of holding the phone.
 

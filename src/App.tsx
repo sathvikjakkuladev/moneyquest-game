@@ -98,7 +98,7 @@ export function App() {
           )}
           {DEV && screen === 'play' && kind === 'room' && <MapEditor stage={stage} />}
           {/* Menus: on a phone on its side they're drawn smaller (CSS zoom) so they fit. */}
-          <div className="absolute left-0 top-0" style={stage.ui < 1 ? { width: stage.width / stage.ui, height: stage.height / stage.ui, zoom: stage.ui } : { width: '100%', height: '100%' }}>
+          <div className="absolute left-0 top-0" style={stage.ui < 1 ? { width: stage.width / stage.ui, height: stage.height / stage.ui, transform: `scale(${stage.ui})`, transformOrigin: '0 0' } : { width: '100%', height: '100%' }}>
           {BOSS_DEMO && (screen === 'title' || (screen === 'play' && kind === 'room')) && <BossDemo />}
           {!BOSS_DEMO && screen === 'title' && newSlot === null && (
             <div className="pointer-events-auto h-full">

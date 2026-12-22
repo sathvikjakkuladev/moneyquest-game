@@ -1,3 +1,4 @@
+import { goFullscreen } from './fullscreen.ts';
 import { lazy, Suspense, useEffect, useState } from 'react';
 import { MusicSwitch } from './MusicToggle.tsx';
 import { xpToReach } from '../core/progression.ts';
@@ -90,7 +91,7 @@ function Settings({ onClose }: { onClose: () => void }) {
           </Suspense>
         )}
         {document.fullscreenEnabled && (
-          <button className="btn btn-quiet self-start" aria-pressed={full} onClick={() => void (full ? document.exitFullscreen() : document.documentElement.requestFullscreen()).catch(() => {})}>
+          <button className="btn btn-quiet self-start" aria-pressed={full} onClick={() => void (full ? document.exitFullscreen() : goFullscreen()).catch(() => {})}>
             {full ? 'Leave full screen' : 'Full screen'}
           </button>
         )}

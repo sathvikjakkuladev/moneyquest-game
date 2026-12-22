@@ -1,4 +1,4 @@
-// Phones: held upright the game asks to be turned sideways; on its side the menus fit the short screen,
+// Phones: held upright the game has to be turned sideways; on its side the menus fit the short screen,
 // the arrows move the player, and the action button (bottom right, no "Space") talks to people.
 import { devices, expect, test } from '@playwright/test';
 import { saveWith } from './mp.ts';
@@ -8,12 +8,12 @@ const phone = { isMobile: true, hasTouch: true, deviceScaleFactor: 2, userAgent:
 
 test.describe('phone upright', () => {
   test.use({ ...phone, viewport: { width: 390, height: 844 } });
-  test('asks to turn the phone sideways, and can be dismissed', async ({ page }) => {
+  test('has to be turned sideways to play', async ({ page }) => {
     await page.goto('./?e2e');
     await expect(page.getByRole('dialog', { name: 'Turn your phone sideways' })).toBeVisible();
-    await page.getByRole('button', { name: 'Play upright anyway' }).click();
+    await page.setViewportSize({ width: 844, height: 390 }); // turned
     await expect(page.getByRole('dialog', { name: 'Turn your phone sideways' })).toHaveCount(0);
-    await expect(page.getByRole('button', { name: /New game/ }).first()).toBeVisible();
+    await expect(page.getByRole('button', { name: /New game/ }).first()).toBeInViewport();
   });
 });
 

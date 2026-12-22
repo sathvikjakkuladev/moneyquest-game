@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import questionFile from '../data/questions.json';
+import { BANK, CSV_BANK, EXTRA_BANK } from '../data/bank.ts';
 import { HELD_OUT, MONEY_CHECK_FORMS } from '../data/moneyCheckForms.ts';
 import v2 from '../assets/v2.json';
 import { exitAt, exitTarget, ROOMS, standable } from '../data/rooms.ts';
@@ -15,10 +15,8 @@ import { ALL_DISTRICTS, bossReady, levelFor, zoneOpen } from './progression.ts';
 import { battlePool, draw, newQuestionState, poolOf, record, show } from './questions.ts';
 import { seeded, shuffle } from './rng.ts';
 import { emptySave, migrate, newSlot, randomNickname, SAVE_VERSION, validNickname } from './save.ts';
-import type { QuestionFile } from './types.ts';
 import { BANDS, TOPICS } from './types.ts';
 
-const BANK = (questionFile as unknown as QuestionFile).questions;
 const byId = new Map(BANK.map((q) => [q.id, q]));
 
 describe('rng', () => {
@@ -37,9 +35,25 @@ describe('Money Check forms', () => {
         expect(qs.every((q) => q && q.band === band)).toBe(true);
         for (const t of TOPICS) expect(qs.filter((q) => q.topic === t)).toHaveLength(2);
       }
-      for (const t of TOPICS) expect(battlePool(BANK, t, band, HELD_OUT)).toHaveLength(11);
+      for (const t of TOPICS) expect(battlePool(CSV_BANK, t, band, HELD_OUT)).toHaveLength(11);
+      for (const t of TOPICS) expect(battlePool(BANK, t, band, HELD_OUT)).toHaveLength(36); // with the 25 extra
     }
     expect(HELD_OUT.size).toBe(48);
+  });
+});
+
+describe('extra questions', () => {
+  it('25 per topic and band, well formed, no clashing ids or repeated questions', () => {
+    for (const band of BANDS) for (const t of TOPICS) expect(EXTRA_BANK.filter((q) => q.band === band && q.topic === t)).toHaveLength(25);
+    expect(new Set(BANK.map((q) => q.id)).size).toBe(BANK.length);
+    expect(new Set(BANK.map((q) => q.question.toLowerCase())).size).toBe(BANK.length);
+    for (const q of EXTRA_BANK) {
+      expect(q.options).toHaveLength(4);
+      expect(new Set(q.options).size).toBe(4);
+      expect(q.correct).toBeGreaterThanOrEqual(0);
+      expect(q.correct).toBeLessThan(4);
+      expect(q.explanation.length).toBeGreaterThan(5);
+    }
   });
 });
 

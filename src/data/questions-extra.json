@@ -1,0 +1,4205 @@
+{
+ "note": "Extra questions written by Claude (AI) at Sathvik's request on 2026-12-22, used alongside src/data/questions.json. DRAFTS for Sathvik to review. Game-side and edited by hand; ids end in -Xnn so they never clash with the CSV bank.",
+ "questions": [
+  {
+   "id": "ES-E-X01",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "You have 8 dollars and buy a book for 5 dollars. How much is left?",
+   "options": [
+    "4 dollars",
+    "13 dollars",
+    "2 dollars",
+    "3 dollars"
+   ],
+   "correct": 3,
+   "explanation": "8 minus 5 equals 3."
+  },
+  {
+   "id": "ES-E-X02",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "Where can you keep money safe and earn a little interest?",
+   "options": [
+    "A savings account at a bank",
+    "A jar on the playground",
+    "Your coat pocket",
+    "A shoebox under the bed"
+   ],
+   "correct": 0,
+   "explanation": "Banks keep money safe, and savings accounts pay interest."
+  },
+  {
+   "id": "ES-E-X03",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "Which is the best example of saving?",
+   "options": [
+    "Putting 2 dollars in your piggy bank each week",
+    "Spending all your allowance on candy",
+    "Losing a dollar on the bus",
+    "Lending your money to a stranger"
+   ],
+   "correct": 0,
+   "explanation": "Saving means keeping money to use later."
+  },
+  {
+   "id": "ES-E-X04",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "A toy costs 12 dollars. You have 7 dollars. How much more do you need?",
+   "options": [
+    "19 dollars",
+    "7 dollars",
+    "5 dollars",
+    "4 dollars"
+   ],
+   "correct": 2,
+   "explanation": "12 minus 7 equals 5."
+  },
+  {
+   "id": "ES-E-X05",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "Comparing prices at two stores helps you...",
+   "options": [
+    "Buy things you do not need",
+    "Forget what you wanted",
+    "Spend more money",
+    "Find the better deal"
+   ],
+   "correct": 3,
+   "explanation": "When you compare, you can pick the store with the lower price."
+  },
+  {
+   "id": "ES-E-X06",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "Which of these is a want, not a need?",
+   "options": [
+    "A warm coat in winter",
+    "Healthy food",
+    "A new video game",
+    "Clean water"
+   ],
+   "correct": 2,
+   "explanation": "You can live without a video game. Food, water and warm clothes are needs."
+  },
+  {
+   "id": "ES-E-X07",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "Which of these does everyone need?",
+   "options": [
+    "Concert tickets",
+    "A toy robot",
+    "A place to live",
+    "A movie ticket"
+   ],
+   "correct": 2,
+   "explanation": "Everyone needs a safe place to live. The others are wants."
+  },
+  {
+   "id": "ES-E-X08",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "Money you put away for something you will buy later is for a savings...",
+   "options": [
+    "Goal",
+    "Tax",
+    "Bill",
+    "Loan"
+   ],
+   "correct": 0,
+   "explanation": "A savings goal is something you are saving up to buy."
+  },
+  {
+   "id": "ES-E-X09",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "If you save 3 dollars every week, how much will you have after 4 weeks?",
+   "options": [
+    "7 dollars",
+    "12 dollars",
+    "3 dollars",
+    "16 dollars"
+   ],
+   "correct": 1,
+   "explanation": "3 dollars times 4 weeks equals 12 dollars."
+  },
+  {
+   "id": "ES-E-X10",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "What is a coupon?",
+   "options": [
+    "A coin from another country",
+    "A kind of bank account",
+    "A paper or code that lowers the price",
+    "A bill you must pay"
+   ],
+   "correct": 2,
+   "explanation": "Coupons give you money off what you buy."
+  },
+  {
+   "id": "ES-E-X11",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "Why is it smart to make a shopping list?",
+   "options": [
+    "It lets you skip paying",
+    "It helps you buy only what you planned",
+    "It makes everything free",
+    "It makes the store bigger"
+   ],
+   "correct": 1,
+   "explanation": "A list keeps you from buying extra things you did not plan for."
+  },
+  {
+   "id": "ES-E-X12",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "Buying something you did not plan to buy, just because you saw it, is called...",
+   "options": [
+    "A budget",
+    "A savings goal",
+    "An impulse buy",
+    "A paycheck"
+   ],
+   "correct": 2,
+   "explanation": "Impulse buys happen fast, without a plan."
+  },
+  {
+   "id": "ES-E-X13",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "Which choice saves the most money?",
+   "options": [
+    "Fixing a toy instead of buying a new one",
+    "Buying two of the same toy",
+    "Buying a new toy every week",
+    "Throwing away toys that still work"
+   ],
+   "correct": 0,
+   "explanation": "Fixing something usually costs less than buying it again."
+  },
+  {
+   "id": "ES-E-X14",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "You get 10 dollars for your birthday. Which plan saves some and spends some?",
+   "options": [
+    "Lose the money on the way home",
+    "Spend 10 dollars on snacks",
+    "Spend all 10 dollars today",
+    "Save 5 dollars and spend 5 dollars"
+   ],
+   "correct": 3,
+   "explanation": "Splitting your money lets you enjoy some now and save some for later."
+  },
+  {
+   "id": "ES-E-X15",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "A sale price is...",
+   "options": [
+    "The highest price a store charges",
+    "The price after tax is added",
+    "A price that never changes",
+    "A lower price for a short time"
+   ],
+   "correct": 3,
+   "explanation": "Stores lower prices for a sale, then raise them again later."
+  },
+  {
+   "id": "ES-E-X16",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "Which coin is worth the most?",
+   "options": [
+    "A quarter",
+    "A dime",
+    "A nickel",
+    "A penny"
+   ],
+   "correct": 0,
+   "explanation": "A quarter is 25 cents, a dime 10, a nickel 5 and a penny 1."
+  },
+  {
+   "id": "ES-E-X17",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "How many cents are in one dollar?",
+   "options": [
+    "100",
+    "10",
+    "50",
+    "25"
+   ],
+   "correct": 0,
+   "explanation": "One dollar equals 100 cents."
+  },
+  {
+   "id": "ES-E-X18",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "Three quarters are worth how many cents?",
+   "options": [
+    "30 cents",
+    "3 cents",
+    "25 cents",
+    "75 cents"
+   ],
+   "correct": 3,
+   "explanation": "Each quarter is 25 cents, and 25 times 3 is 75."
+  },
+  {
+   "id": "ES-E-X19",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "Why is it good to save a little every time you get money?",
+   "options": [
+    "Saving makes prices go up",
+    "Stores will not let you buy anything",
+    "Your savings grow little by little",
+    "Money disappears if you keep it"
+   ],
+   "correct": 2,
+   "explanation": "Small amounts add up over time."
+  },
+  {
+   "id": "ES-E-X20",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "Your goal is a 20-dollar ball. You have saved 15 dollars. How much more do you need?",
+   "options": [
+    "15 dollars",
+    "5 dollars",
+    "35 dollars",
+    "10 dollars"
+   ],
+   "correct": 1,
+   "explanation": "20 minus 15 equals 5."
+  },
+  {
+   "id": "ES-E-X21",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "Why should you check your change after buying something?",
+   "options": [
+    "To count how many coins the store has",
+    "Because change is always wrong",
+    "To make sure you got the right amount back",
+    "To trade it for candy"
+   ],
+   "correct": 2,
+   "explanation": "Checking your change helps you catch mistakes."
+  },
+  {
+   "id": "ES-E-X22",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "A store sells 2 apples for 1 dollar. How much do 6 apples cost?",
+   "options": [
+    "3 dollars",
+    "2 dollars",
+    "6 dollars",
+    "12 dollars"
+   ],
+   "correct": 0,
+   "explanation": "6 apples is 3 groups of 2 apples, so it costs 3 dollars."
+  },
+  {
+   "id": "ES-E-X23",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "Which is a good reason to save money?",
+   "options": [
+    "To be ready for something you need later",
+    "To make your piggy bank heavy",
+    "So you never buy anything again",
+    "Because spending is against the law"
+   ],
+   "correct": 0,
+   "explanation": "Savings help you pay for future needs and goals."
+  },
+  {
+   "id": "ES-E-X24",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "Sharing, saving and spending are three ways to...",
+   "options": [
+    "Use your money",
+    "Borrow money",
+    "Lose money",
+    "Earn money"
+   ],
+   "correct": 0,
+   "explanation": "Once you have money, you can share it, save it or spend it."
+  },
+  {
+   "id": "ES-E-X25",
+   "topic": "Spending and Saving",
+   "band": "K-5",
+   "question": "When you buy something, the store gives you a paper that shows what you paid. It is called a...",
+   "options": [
+    "Loan",
+    "Receipt",
+    "Coupon",
+    "Paycheck"
+   ],
+   "correct": 1,
+   "explanation": "A receipt is a record of what you bought and paid."
+  },
+  {
+   "id": "CD-E-X01",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "If you borrow a book from the library, you must...",
+   "options": [
+    "Give it to the teacher next year",
+    "Bring it back by the due date",
+    "Keep it forever",
+    "Sell it to a friend"
+   ],
+   "correct": 1,
+   "explanation": "Borrowing means you give it back, just like with money."
+  },
+  {
+   "id": "CD-E-X02",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "A lender is...",
+   "options": [
+    "A person who sells toys",
+    "Someone who always pays your bills",
+    "A kind of piggy bank",
+    "Someone who lets you borrow money"
+   ],
+   "correct": 3,
+   "explanation": "The lender gives the money; the borrower pays it back."
+  },
+  {
+   "id": "CD-E-X03",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "A borrower is...",
+   "options": [
+    "A store that sells things",
+    "Someone who gets money and must pay it back",
+    "Someone who gives money away",
+    "A person who never spends"
+   ],
+   "correct": 1,
+   "explanation": "A borrower owes the money back to the lender."
+  },
+  {
+   "id": "CD-E-X04",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "You borrow 10 dollars and must pay back 11 dollars. The extra 1 dollar is...",
+   "options": [
+    "Interest",
+    "A gift",
+    "A coupon",
+    "Change"
+   ],
+   "correct": 0,
+   "explanation": "Interest is the extra money you pay for borrowing."
+  },
+  {
+   "id": "CD-E-X05",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "Why should you only borrow what you can pay back?",
+   "options": [
+    "So you do not get stuck in debt",
+    "Because borrowing is always free",
+    "So the lender gets angry",
+    "Because debt makes you rich"
+   ],
+   "correct": 0,
+   "explanation": "If you borrow too much, it can be hard to pay it all back."
+  },
+  {
+   "id": "CD-E-X06",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "A due date is...",
+   "options": [
+    "The day you get paid",
+    "The day you must pay something back",
+    "Your birthday",
+    "The day a store opens"
+   ],
+   "correct": 1,
+   "explanation": "Paying by the due date keeps you out of trouble with fees."
+  },
+  {
+   "id": "CD-E-X07",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "You owe 15 dollars. You pay back 5 dollars each week. How many weeks until it is paid off?",
+   "options": [
+    "3 weeks",
+    "15 weeks",
+    "5 weeks",
+    "2 weeks"
+   ],
+   "correct": 0,
+   "explanation": "15 divided by 5 equals 3."
+  },
+  {
+   "id": "CD-E-X08",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "What can happen if you do not pay back money you borrowed?",
+   "options": [
+    "The debt disappears by itself",
+    "The lender gives you more money",
+    "You keep it and nothing happens",
+    "People may not trust you to borrow again"
+   ],
+   "correct": 3,
+   "explanation": "Not paying back hurts trust and can bring extra costs."
+  },
+  {
+   "id": "CD-E-X09",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "Using a credit card is like...",
+   "options": [
+    "Using money you saved",
+    "Getting free money",
+    "Borrowing money that you pay back later",
+    "Winning a prize"
+   ],
+   "correct": 2,
+   "explanation": "A credit card lets you borrow now and pay the bill later."
+  },
+  {
+   "id": "CD-E-X10",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "A debit card uses...",
+   "options": [
+    "Free money from the store",
+    "Money you borrow from the bank",
+    "Money already in your bank account",
+    "Money from your friends"
+   ],
+   "correct": 2,
+   "explanation": "A debit card takes money straight from your own account."
+  },
+  {
+   "id": "CD-E-X11",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "Which is the best way to pay for a snack?",
+   "options": [
+    "With a credit card you cannot pay back",
+    "With money you already have",
+    "With money borrowed from a stranger",
+    "By promising to pay next year"
+   ],
+   "correct": 1,
+   "explanation": "Paying with your own money means you owe nothing."
+  },
+  {
+   "id": "CD-E-X12",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "Being a trustworthy borrower means...",
+   "options": [
+    "Paying back on time",
+    "Hiding from the lender",
+    "Forgetting what you owe",
+    "Borrowing more and more"
+   ],
+   "correct": 0,
+   "explanation": "People trust borrowers who pay back on time."
+  },
+  {
+   "id": "CD-E-X13",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "A friend lends you a pencil. A good borrower...",
+   "options": [
+    "Breaks it on purpose",
+    "Gives it back in good shape",
+    "Gives it to someone else",
+    "Keeps it and says nothing"
+   ],
+   "correct": 1,
+   "explanation": "Return what you borrow, the way you got it."
+  },
+  {
+   "id": "CD-E-X14",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "Which costs more in the end?",
+   "options": [
+    "Waiting until you have the money",
+    "Paying with money you saved",
+    "Using a coupon",
+    "Borrowing money and paying interest"
+   ],
+   "correct": 3,
+   "explanation": "Interest makes borrowed things cost more."
+  },
+  {
+   "id": "CD-E-X15",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "You owe 20 dollars and pay back 20 dollars. How much do you still owe?",
+   "options": [
+    "20 dollars",
+    "10 dollars",
+    "40 dollars",
+    "0 dollars"
+   ],
+   "correct": 3,
+   "explanation": "20 minus 20 equals 0, so the debt is paid."
+  },
+  {
+   "id": "CD-E-X16",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "Credit card companies usually send a bill every...",
+   "options": [
+    "Hour",
+    "Ten years",
+    "Month",
+    "Day"
+   ],
+   "correct": 2,
+   "explanation": "Credit card bills, called statements, usually come once a month."
+  },
+  {
+   "id": "CD-E-X17",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "Why is saving up for a big thing often better than borrowing for it?",
+   "options": [
+    "You avoid paying interest",
+    "Saving costs more than borrowing",
+    "Stores only take borrowed money",
+    "Borrowing makes the thing cheaper"
+   ],
+   "correct": 0,
+   "explanation": "When you save first, you do not pay interest."
+  },
+  {
+   "id": "CD-E-X18",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "An IOU is...",
+   "options": [
+    "A store coupon",
+    "A savings account",
+    "A note that says you owe someone",
+    "A type of coin"
+   ],
+   "correct": 2,
+   "explanation": "IOU sounds like \"I owe you.\""
+  },
+  {
+   "id": "CD-E-X19",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "Which is an example of borrowing?",
+   "options": [
+    "Saving coins in a jar",
+    "Getting a loan from a bank",
+    "Earning money from chores",
+    "Getting a gift from Grandma"
+   ],
+   "correct": 1,
+   "explanation": "A loan is borrowed money you must pay back."
+  },
+  {
+   "id": "CD-E-X20",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "You borrow 2 dollars on Monday and 3 dollars on Tuesday. How much do you owe?",
+   "options": [
+    "6 dollars",
+    "5 dollars",
+    "3 dollars",
+    "1 dollar"
+   ],
+   "correct": 1,
+   "explanation": "2 plus 3 equals 5."
+  },
+  {
+   "id": "CD-E-X21",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "Paying bills late can mean...",
+   "options": [
+    "Nothing ever happens",
+    "Getting a discount",
+    "Paying extra fees",
+    "Getting paid more"
+   ],
+   "correct": 2,
+   "explanation": "Many bills add a late fee if you pay after the due date."
+  },
+  {
+   "id": "CD-E-X22",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "Good credit means...",
+   "options": [
+    "You never use money",
+    "You owe everyone money",
+    "People trust you to pay back what you borrow",
+    "You have lots of toys"
+   ],
+   "correct": 2,
+   "explanation": "Good credit comes from paying back on time."
+  },
+  {
+   "id": "CD-E-X23",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "Before you borrow money, you should ask yourself...",
+   "options": [
+    "Whether the lender likes games",
+    "How and when you will pay it back",
+    "What color the money is",
+    "How to spend it fastest"
+   ],
+   "correct": 1,
+   "explanation": "Have a plan to pay it back before you borrow."
+  },
+  {
+   "id": "CD-E-X24",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "Too much debt can make it hard to...",
+   "options": [
+    "Read books",
+    "Pay for the things you need",
+    "Play outside",
+    "Count to ten"
+   ],
+   "correct": 1,
+   "explanation": "Debt payments use up money you need for other things."
+  },
+  {
+   "id": "CD-E-X25",
+   "topic": "Credit and Debt",
+   "band": "K-5",
+   "question": "A loan to buy a house is called a...",
+   "options": [
+    "Allowance",
+    "Coupon",
+    "Paycheck",
+    "Mortgage"
+   ],
+   "correct": 3,
+   "explanation": "Most people buy homes with a mortgage loan."
+  },
+  {
+   "id": "EI-E-X01",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "A person who starts and runs their own business is called an...",
+   "options": [
+    "Borrower",
+    "Customer",
+    "Employee",
+    "Entrepreneur"
+   ],
+   "correct": 3,
+   "explanation": "Entrepreneurs start businesses and take risks to earn money."
+  },
+  {
+   "id": "EI-E-X02",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "Doing chores to earn money is a way to...",
+   "options": [
+    "Pay taxes",
+    "Borrow money",
+    "Spend money",
+    "Earn income"
+   ],
+   "correct": 3,
+   "explanation": "Money you earn from work is income."
+  },
+  {
+   "id": "EI-E-X03",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "Which worker's job is to help sick people get well?",
+   "options": [
+    "Nurse",
+    "Pilot",
+    "Mail carrier",
+    "Bus driver"
+   ],
+   "correct": 0,
+   "explanation": "Nurses care for people who are sick or hurt."
+  },
+  {
+   "id": "EI-E-X04",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "You walk a dog for 3 dollars a day. How much do you earn in 5 days?",
+   "options": [
+    "3 dollars",
+    "15 dollars",
+    "8 dollars",
+    "20 dollars"
+   ],
+   "correct": 1,
+   "explanation": "3 dollars times 5 days equals 15 dollars."
+  },
+  {
+   "id": "EI-E-X05",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "Your boss is the person who...",
+   "options": [
+    "Lends you money",
+    "Is in charge of you at work",
+    "Buys things at your store",
+    "Delivers your mail"
+   ],
+   "correct": 1,
+   "explanation": "A boss, or manager, guides and checks your work."
+  },
+  {
+   "id": "EI-E-X06",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "Going to school and learning new skills can help you...",
+   "options": [
+    "Spend more money now",
+    "Get a better job later",
+    "Avoid all taxes",
+    "Never need to work"
+   ],
+   "correct": 1,
+   "explanation": "Skills and education help people earn more."
+  },
+  {
+   "id": "EI-E-X07",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "A customer is someone who...",
+   "options": [
+    "Buys goods or services",
+    "Makes the products",
+    "Owns the store",
+    "Collects taxes"
+   ],
+   "correct": 0,
+   "explanation": "Businesses earn money from customers."
+  },
+  {
+   "id": "EI-E-X08",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "A service is...",
+   "options": [
+    "Something you can hold, like a toy",
+    "Work done for someone, like a haircut",
+    "A kind of tax",
+    "Money you save"
+   ],
+   "correct": 1,
+   "explanation": "Services are jobs people do for you."
+  },
+  {
+   "id": "EI-E-X09",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "Goods are...",
+   "options": [
+    "Promises to pay later",
+    "Jobs people do for you",
+    "Money in the bank",
+    "Things you can touch and buy, like a bike"
+   ],
+   "correct": 3,
+   "explanation": "Goods are things; services are actions."
+  },
+  {
+   "id": "EI-E-X10",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "Which of these is a service?",
+   "options": [
+    "A box of crayons",
+    "A sandwich",
+    "A new pair of shoes",
+    "A teacher teaching a class"
+   ],
+   "correct": 3,
+   "explanation": "Teaching is work done for others, so it is a service."
+  },
+  {
+   "id": "EI-E-X11",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "Why do most people work?",
+   "options": [
+    "Because money grows on trees",
+    "So they never have to learn",
+    "To spend all day borrowing",
+    "To earn money for needs and wants"
+   ],
+   "correct": 3,
+   "explanation": "Work pays for food, homes and other things people need and want."
+  },
+  {
+   "id": "EI-E-X12",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "A salary is...",
+   "options": [
+    "Money you find on the ground",
+    "A set amount of pay for a year of work",
+    "A gift from a friend",
+    "Money you borrow"
+   ],
+   "correct": 1,
+   "explanation": "Salaries are paid in equal parts through the year."
+  },
+  {
+   "id": "EI-E-X13",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "You earn 10 dollars and 1 dollar goes to taxes. How much do you keep?",
+   "options": [
+    "11 dollars",
+    "9 dollars",
+    "10 dollars",
+    "1 dollar"
+   ],
+   "correct": 1,
+   "explanation": "10 minus 1 equals 9."
+  },
+  {
+   "id": "EI-E-X14",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "What helps pay for roads, schools and parks?",
+   "options": [
+    "Interest on savings",
+    "Taxes",
+    "Coupons",
+    "Allowance"
+   ],
+   "correct": 1,
+   "explanation": "Governments use tax money for things everyone shares."
+  },
+  {
+   "id": "EI-E-X15",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "A tip is...",
+   "options": [
+    "The price of a toy",
+    "Money you owe the bank",
+    "Extra money given for good service",
+    "A tax on food"
+   ],
+   "correct": 2,
+   "explanation": "People often tip servers, drivers and hair stylists."
+  },
+  {
+   "id": "EI-E-X16",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "Selling crafts you made is an example of...",
+   "options": [
+    "Starting a small business",
+    "Paying a bill",
+    "Borrowing money",
+    "Saving in a bank"
+   ],
+   "correct": 0,
+   "explanation": "Making and selling things is running a business."
+  },
+  {
+   "id": "EI-E-X17",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "Which skill helps at any job?",
+   "options": [
+    "Giving up quickly",
+    "Being rude",
+    "Being on time",
+    "Forgetting instructions"
+   ],
+   "correct": 2,
+   "explanation": "Employers count on workers who show up on time."
+  },
+  {
+   "id": "EI-E-X18",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "A firefighter's pay usually comes from...",
+   "options": [
+    "Their own savings",
+    "Selling fire trucks",
+    "Taxes collected by the city or town",
+    "Tips from people"
+   ],
+   "correct": 2,
+   "explanation": "Public workers are paid with tax money."
+  },
+  {
+   "id": "EI-E-X19",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "A business earns more income when it...",
+   "options": [
+    "Sells more goods or services",
+    "Gives everything away",
+    "Stops making things",
+    "Closes its doors"
+   ],
+   "correct": 0,
+   "explanation": "More sales bring in more money."
+  },
+  {
+   "id": "EI-E-X20",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "Working together with others to get a job done is called...",
+   "options": [
+    "Teamwork",
+    "Saving",
+    "Borrowing",
+    "Interest"
+   ],
+   "correct": 0,
+   "explanation": "Teamwork is a skill employers look for."
+  },
+  {
+   "id": "EI-E-X21",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "A job application is...",
+   "options": [
+    "A bill from a store",
+    "A paycheck",
+    "A form you fill out to ask for a job",
+    "A kind of coin"
+   ],
+   "correct": 2,
+   "explanation": "Applications tell employers about you."
+  },
+  {
+   "id": "EI-E-X22",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "You sell 4 cups of lemonade for 1 dollar each. How much money do you make?",
+   "options": [
+    "5 dollars",
+    "4 dollars",
+    "1 dollar",
+    "3 dollars"
+   ],
+   "correct": 1,
+   "explanation": "4 cups times 1 dollar equals 4 dollars."
+  },
+  {
+   "id": "EI-E-X23",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "A lemonade stand pays for lemons and cups. These are its...",
+   "options": [
+    "Profits",
+    "Paychecks",
+    "Costs",
+    "Customers"
+   ],
+   "correct": 2,
+   "explanation": "Costs are what a business spends to make its product."
+  },
+  {
+   "id": "EI-E-X24",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "Profit is the money left after...",
+   "options": [
+    "Borrowing from the bank",
+    "Giving all the money away",
+    "Paying the costs of the business",
+    "Buying more toys"
+   ],
+   "correct": 2,
+   "explanation": "Profit equals money earned minus costs."
+  },
+  {
+   "id": "EI-E-X25",
+   "topic": "Employment and Income",
+   "band": "K-5",
+   "question": "Which is an example of earning money?",
+   "options": [
+    "Getting paid for mowing a lawn",
+    "Borrowing 5 dollars from a friend",
+    "Spending money at a store",
+    "Paying back a loan"
+   ],
+   "correct": 0,
+   "explanation": "Getting paid for work is earning."
+  },
+  {
+   "id": "IN-E-X01",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "A shareholder is someone who...",
+   "options": [
+    "Works at a bank",
+    "Owns part of a company",
+    "Sells candy",
+    "Borrows money from a store"
+   ],
+   "correct": 1,
+   "explanation": "Owning shares, or stock, makes you a part owner."
+  },
+  {
+   "id": "IN-E-X02",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "When a company does well, its stock price often...",
+   "options": [
+    "Disappears",
+    "Turns into a bond",
+    "Goes down to zero",
+    "Goes up"
+   ],
+   "correct": 3,
+   "explanation": "People pay more for shares of a company that is doing well."
+  },
+  {
+   "id": "IN-E-X03",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "Interest you earn on savings is...",
+   "options": [
+    "A fee you pay to the bank",
+    "Money the bank pays you for keeping money there",
+    "Money taken away by taxes",
+    "A kind of debt"
+   ],
+   "correct": 1,
+   "explanation": "Banks pay interest because they use your deposits to make loans."
+  },
+  {
+   "id": "IN-E-X04",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "You put 100 dollars in savings and earn 2 dollars of interest. How much do you have now?",
+   "options": [
+    "200 dollars",
+    "98 dollars",
+    "100 dollars",
+    "102 dollars"
+   ],
+   "correct": 3,
+   "explanation": "100 plus 2 equals 102."
+  },
+  {
+   "id": "IN-E-X05",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "\"Don't put all your eggs in one basket\" means...",
+   "options": [
+    "Spread your money across different things",
+    "Never save money",
+    "Keep all your money in one place",
+    "Only buy eggs"
+   ],
+   "correct": 0,
+   "explanation": "If one investment does badly, the others can help."
+  },
+  {
+   "id": "IN-E-X06",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "Starting to save and invest when you are young helps because...",
+   "options": [
+    "Prices never change",
+    "Your money has more years to grow",
+    "Investing is only for kids",
+    "Kids get free stocks"
+   ],
+   "correct": 1,
+   "explanation": "Time lets interest and growth add up."
+  },
+  {
+   "id": "IN-E-X07",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "Which is riskiest?",
+   "options": [
+    "Saving coins in a piggy bank",
+    "Putting money in a bank account",
+    "Keeping money in a savings account",
+    "Putting all your money in one company's stock"
+   ],
+   "correct": 3,
+   "explanation": "One company can do badly, and you could lose a lot."
+  },
+  {
+   "id": "IN-E-X08",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "A company is...",
+   "options": [
+    "A type of coin",
+    "A bank loan",
+    "A business that makes or sells things",
+    "A tax"
+   ],
+   "correct": 2,
+   "explanation": "Companies sell goods or services to earn money."
+  },
+  {
+   "id": "IN-E-X09",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "Earning interest on your interest makes money grow...",
+   "options": [
+    "Not at all",
+    "Only for one day",
+    "Slower over time",
+    "Faster over time"
+   ],
+   "correct": 3,
+   "explanation": "This is compound interest, and it speeds up growth."
+  },
+  {
+   "id": "IN-E-X10",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "If you invest in a company and it does badly, you can...",
+   "options": [
+    "Get free toys",
+    "Always get double back",
+    "Never lose anything",
+    "Lose some of your money"
+   ],
+   "correct": 3,
+   "explanation": "Investing has risk; prices can go down."
+  },
+  {
+   "id": "IN-E-X11",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "The money you first put into an investment is called the...",
+   "options": [
+    "Profit",
+    "Principal",
+    "Tax",
+    "Dividend"
+   ],
+   "correct": 1,
+   "explanation": "The principal is your starting amount."
+  },
+  {
+   "id": "IN-E-X12",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "A savings account pays you 1 dollar of interest each month. How much in a year?",
+   "options": [
+    "24 dollars",
+    "12 dollars",
+    "1 dollar",
+    "10 dollars"
+   ],
+   "correct": 1,
+   "explanation": "There are 12 months in a year, so 12 dollars."
+  },
+  {
+   "id": "IN-E-X13",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "Why does patience help investors?",
+   "options": [
+    "Prices never change",
+    "Investments can grow over many years",
+    "Waiting makes all risk go away",
+    "Stocks only grow in one day"
+   ],
+   "correct": 1,
+   "explanation": "Long-term investors give their money time to grow."
+  },
+  {
+   "id": "IN-E-X14",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "Which is an example of investing in yourself?",
+   "options": [
+    "Losing your homework",
+    "Watching TV all day",
+    "Buying lots of candy",
+    "Learning a new skill"
+   ],
+   "correct": 3,
+   "explanation": "Skills can help you earn more later."
+  },
+  {
+   "id": "IN-E-X15",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "A goal you plan to reach many years from now is a...",
+   "options": [
+    "Short-term goal",
+    "Daily chore",
+    "Long-term goal",
+    "Weekly bill"
+   ],
+   "correct": 2,
+   "explanation": "Long-term goals take years to reach."
+  },
+  {
+   "id": "IN-E-X16",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "Which is a long-term goal?",
+   "options": [
+    "Buying a snack today",
+    "Paying for lunch",
+    "Buying a pencil",
+    "Saving for college"
+   ],
+   "correct": 3,
+   "explanation": "College is many years away for kids."
+  },
+  {
+   "id": "IN-E-X17",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "In investing, return means...",
+   "options": [
+    "The money you borrow",
+    "The price of a toy",
+    "What you earn from an investment",
+    "The tax you pay"
+   ],
+   "correct": 2,
+   "explanation": "Return is how much your investment gained or lost."
+  },
+  {
+   "id": "IN-E-X18",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "Owning stock in a company you like means you...",
+   "options": [
+    "Own a tiny part of that company",
+    "Must work there",
+    "Get its products free",
+    "Become its boss"
+   ],
+   "correct": 0,
+   "explanation": "Each share is a small piece of the company."
+  },
+  {
+   "id": "IN-E-X19",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "Your 10 dollars grows to 12 dollars. How much did it grow?",
+   "options": [
+    "10 dollars",
+    "22 dollars",
+    "12 dollars",
+    "2 dollars"
+   ],
+   "correct": 3,
+   "explanation": "12 minus 10 equals 2."
+  },
+  {
+   "id": "IN-E-X20",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "Why do some people invest instead of only saving?",
+   "options": [
+    "To try to grow their money more",
+    "To spend money faster",
+    "Because banks do not exist",
+    "Because investing has no risk"
+   ],
+   "correct": 0,
+   "explanation": "Investments can grow more than savings, but they have more risk."
+  },
+  {
+   "id": "IN-E-X21",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "Real estate is...",
+   "options": [
+    "A type of candy",
+    "Land and buildings",
+    "A kind of bank card",
+    "A job"
+   ],
+   "correct": 1,
+   "explanation": "People invest in real estate, like houses and land."
+  },
+  {
+   "id": "IN-E-X22",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "Why do stock prices change?",
+   "options": [
+    "People change how much they want to buy them",
+    "Every stock must cost one dollar",
+    "Stocks get old like food",
+    "Prices are set once and never move"
+   ],
+   "correct": 0,
+   "explanation": "When more people want to buy, prices rise; when more want to sell, they fall."
+  },
+  {
+   "id": "IN-E-X23",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "Saving money in a bank is usually...",
+   "options": [
+    "Lower risk and lower return",
+    "No risk and a huge return",
+    "High risk and high return",
+    "High risk and no return"
+   ],
+   "correct": 0,
+   "explanation": "Bank savings are safe but grow slowly."
+  },
+  {
+   "id": "IN-E-X24",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "A good investor...",
+   "options": [
+    "Never checks their plan",
+    "Buys whatever a stranger says",
+    "Spends all savings in one day",
+    "Learns before buying and thinks long term"
+   ],
+   "correct": 3,
+   "explanation": "Learning and patience help investors."
+  },
+  {
+   "id": "IN-E-X25",
+   "topic": "Investing",
+   "band": "K-5",
+   "question": "You save 5 dollars a month for 12 months. How much do you have?",
+   "options": [
+    "65 dollars",
+    "50 dollars",
+    "17 dollars",
+    "60 dollars"
+   ],
+   "correct": 3,
+   "explanation": "5 times 12 equals 60."
+  },
+  {
+   "id": "RI-E-X01",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "Car insurance helps pay when...",
+   "options": [
+    "You buy gas",
+    "A car is damaged in an accident",
+    "You park at home",
+    "You wash your car"
+   ],
+   "correct": 1,
+   "explanation": "Insurance pays for accidents, not everyday costs."
+  },
+  {
+   "id": "RI-E-X02",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "Home insurance can help pay to fix a house after...",
+   "options": [
+    "A fire or a storm",
+    "A birthday party",
+    "Painting your room for fun",
+    "Buying new toys"
+   ],
+   "correct": 0,
+   "explanation": "Home insurance covers big, unexpected damage."
+  },
+  {
+   "id": "RI-E-X03",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "Wearing a helmet when you ride a bike is a way to...",
+   "options": [
+    "Pay for insurance",
+    "Make the bike faster",
+    "Earn money",
+    "Lower your risk of getting hurt"
+   ],
+   "correct": 3,
+   "explanation": "Safety gear reduces risk."
+  },
+  {
+   "id": "RI-E-X04",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "Which is a safe choice with your money?",
+   "options": [
+    "Carrying all of it everywhere",
+    "Keeping it in a bank",
+    "Telling strangers where it is",
+    "Leaving it on a park bench"
+   ],
+   "correct": 1,
+   "explanation": "Banks keep money safe from loss and theft."
+  },
+  {
+   "id": "RI-E-X05",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "When you can see a risk coming, you can...",
+   "options": [
+    "Ignore it",
+    "Make it bigger",
+    "Spend more money",
+    "Plan and prepare for it"
+   ],
+   "correct": 3,
+   "explanation": "Planning ahead lowers the harm from a risk."
+  },
+  {
+   "id": "RI-E-X06",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "Which is a good way to keep your money safe online?",
+   "options": [
+    "Tell everyone your password",
+    "Use one easy password everywhere",
+    "Post your password online",
+    "Never share your passwords"
+   ],
+   "correct": 3,
+   "explanation": "Passwords protect your accounts."
+  },
+  {
+   "id": "RI-E-X07",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "If someone online asks for your family's bank information, you should...",
+   "options": [
+    "Tell a trusted adult",
+    "Give it to them quickly",
+    "Keep it a secret from everyone",
+    "Send them money"
+   ],
+   "correct": 0,
+   "explanation": "Real companies do not ask kids for bank details. A trusted adult can help."
+  },
+  {
+   "id": "RI-E-X08",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "A message that promises \"free money\" if you click a link might be a...",
+   "options": [
+    "Savings goal",
+    "Budget",
+    "Paycheck",
+    "Scam"
+   ],
+   "correct": 3,
+   "explanation": "If it sounds too good to be true, it probably is."
+  },
+  {
+   "id": "RI-E-X09",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "Locking your bike helps protect it from...",
+   "options": [
+    "Being stolen",
+    "Going too fast",
+    "Rain",
+    "Getting old"
+   ],
+   "correct": 0,
+   "explanation": "A lock lowers the risk of theft."
+  },
+  {
+   "id": "RI-E-X10",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "An insurance company collects premiums from many people so it can...",
+   "options": [
+    "Avoid paying anyone",
+    "Give everyone free money",
+    "Pay for the few who have losses",
+    "Make prices go up at stores"
+   ],
+   "correct": 2,
+   "explanation": "Many people share the cost of a few big losses."
+  },
+  {
+   "id": "RI-E-X11",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "You lose a 20-dollar toy that was not insured. Who pays to replace it?",
+   "options": [
+    "Your school",
+    "The toy store",
+    "You do",
+    "An insurance company"
+   ],
+   "correct": 2,
+   "explanation": "Without insurance, you pay for your own losses."
+  },
+  {
+   "id": "RI-E-X12",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "Which choice adds risk?",
+   "options": [
+    "Saving money",
+    "Wearing a seatbelt",
+    "Looking both ways before crossing",
+    "Riding a bike without a helmet"
+   ],
+   "correct": 3,
+   "explanation": "Skipping safety gear makes getting hurt more likely."
+  },
+  {
+   "id": "RI-E-X13",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "Keeping your money in different places helps because...",
+   "options": [
+    "It makes money disappear",
+    "It means you can never use it",
+    "If one has a problem, you do not lose it all",
+    "It is against the rules"
+   ],
+   "correct": 2,
+   "explanation": "Spreading money out lowers risk."
+  },
+  {
+   "id": "RI-E-X14",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "A smoke detector helps lower the risk of...",
+   "options": [
+    "Catching a cold",
+    "Losing homework",
+    "Spending money",
+    "Fire damage"
+   ],
+   "correct": 3,
+   "explanation": "Early warning helps stop fires and keep people safe."
+  },
+  {
+   "id": "RI-E-X15",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "Insurance is a way to...",
+   "options": [
+    "Share the cost of bad surprises",
+    "Stop all bad things",
+    "Get rich quick",
+    "Borrow money for toys"
+   ],
+   "correct": 0,
+   "explanation": "Insurance helps pay when something bad happens."
+  },
+  {
+   "id": "RI-E-X16",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "A warranty is...",
+   "options": [
+    "A kind of coin",
+    "A loan from the store",
+    "A promise to fix a product if it breaks",
+    "A tax on toys"
+   ],
+   "correct": 2,
+   "explanation": "Warranties cover repairs for a set time."
+  },
+  {
+   "id": "RI-E-X17",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "A choice that is less likely to go wrong is...",
+   "options": [
+    "A scam",
+    "Lower risk",
+    "Always free",
+    "Higher risk"
+   ],
+   "correct": 1,
+   "explanation": "Lower risk means a smaller chance of losing."
+  },
+  {
+   "id": "RI-E-X18",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "Insurance for a tablet costs 5 dollars a month. The 5 dollars is the...",
+   "options": [
+    "Premium",
+    "Paycheck",
+    "Deductible",
+    "Profit"
+   ],
+   "correct": 0,
+   "explanation": "A premium is what you pay for insurance."
+  },
+  {
+   "id": "RI-E-X19",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "Why is it good to save for emergencies?",
+   "options": [
+    "You will never have surprise costs",
+    "Banks pay for everything",
+    "Emergencies are always free",
+    "Cars and teeth can need surprise repairs"
+   ],
+   "correct": 3,
+   "explanation": "Savings help with costs you did not plan for."
+  },
+  {
+   "id": "RI-E-X20",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "Pet insurance helps pay for...",
+   "options": [
+    "Pet food every day",
+    "Vet bills",
+    "A new leash",
+    "Dog toys"
+   ],
+   "correct": 1,
+   "explanation": "Pet insurance covers big vet costs."
+  },
+  {
+   "id": "RI-E-X21",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "Taking a small risk with a little money is safer than...",
+   "options": [
+    "Making a plan",
+    "Taking a big risk with all your money",
+    "Keeping money in a bank",
+    "Saving money"
+   ],
+   "correct": 1,
+   "explanation": "Never risk more than you can afford to lose."
+  },
+  {
+   "id": "RI-E-X22",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "If you play a game where you might lose your coins, that is a...",
+   "options": [
+    "Risk",
+    "Paycheck",
+    "Budget",
+    "Need"
+   ],
+   "correct": 0,
+   "explanation": "Risk is the chance of losing something."
+  },
+  {
+   "id": "RI-E-X23",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "Who is managing risk?",
+   "options": [
+    "Mia saves money in case her bike breaks",
+    "Ava shares her password",
+    "Sam leaves his wallet on the bus",
+    "Leo spends all his money every day"
+   ],
+   "correct": 0,
+   "explanation": "Mia is getting ready for a surprise cost."
+  },
+  {
+   "id": "RI-E-X24",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "Why do people buy health insurance?",
+   "options": [
+    "It pays for candy",
+    "Doctors are always free",
+    "Doctor visits and hospital stays can cost a lot",
+    "It makes you never get sick"
+   ],
+   "correct": 2,
+   "explanation": "Health insurance helps pay big medical bills."
+  },
+  {
+   "id": "RI-E-X25",
+   "topic": "Risk and Insurance",
+   "band": "K-5",
+   "question": "A trusted adult can help you...",
+   "options": [
+    "Decide if something online is safe",
+    "Hide money from your family",
+    "Share secrets with strangers",
+    "Buy things without asking"
+   ],
+   "correct": 0,
+   "explanation": "Ask a grown-up when something online seems strange."
+  },
+  {
+   "id": "FD-E-X01",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "Making a choice means...",
+   "options": [
+    "Picking one thing over another",
+    "Getting everything you want",
+    "Never deciding",
+    "Borrowing money"
+   ],
+   "correct": 0,
+   "explanation": "When money is limited, we have to choose."
+  },
+  {
+   "id": "FD-E-X02",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "You have 5 dollars. A book and a toy each cost 5 dollars. If you buy the book, the toy is your...",
+   "options": [
+    "Paycheck",
+    "Debt",
+    "Opportunity cost",
+    "Profit"
+   ],
+   "correct": 2,
+   "explanation": "The opportunity cost is the next-best thing you gave up."
+  },
+  {
+   "id": "FD-E-X03",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "Thinking about what you will give up is part of making a...",
+   "options": [
+    "Loan",
+    "Good decision",
+    "Paycheck",
+    "Tax"
+   ],
+   "correct": 1,
+   "explanation": "Good decisions weigh what you gain and what you give up."
+  },
+  {
+   "id": "FD-E-X04",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "A short-term goal is something you want...",
+   "options": [
+    "Soon, like this month",
+    "In 20 years",
+    "Only when you grow up",
+    "Never"
+   ],
+   "correct": 0,
+   "explanation": "Short-term goals can be reached quickly."
+  },
+  {
+   "id": "FD-E-X05",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "What is a good first step when making a choice?",
+   "options": [
+    "Pick the first thing you see",
+    "Spend all your money",
+    "Ask a stranger online",
+    "Think about your options"
+   ],
+   "correct": 3,
+   "explanation": "Knowing your options helps you choose well."
+  },
+  {
+   "id": "FD-E-X06",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "Making a list of good points and bad points helps you...",
+   "options": [
+    "Forget your goal",
+    "Avoid thinking",
+    "Spend money faster",
+    "Compare the choices"
+   ],
+   "correct": 3,
+   "explanation": "A pros and cons list shows what each choice offers."
+  },
+  {
+   "id": "FD-E-X07",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "You want a 30-dollar game and save 5 dollars a week. How many weeks will it take?",
+   "options": [
+    "5 weeks",
+    "35 weeks",
+    "6 weeks",
+    "3 weeks"
+   ],
+   "correct": 2,
+   "explanation": "30 divided by 5 equals 6."
+  },
+  {
+   "id": "FD-E-X08",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "Ads on TV and online are made to...",
+   "options": [
+    "Help you save money",
+    "Teach you math",
+    "Pay your bills",
+    "Make you want to buy things"
+   ],
+   "correct": 3,
+   "explanation": "Ads try to get you to spend."
+  },
+  {
+   "id": "FD-E-X09",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "What is the best reason to buy something?",
+   "options": [
+    "Your friend has one",
+    "You need it and it fits your budget",
+    "It is shiny",
+    "An ad said it is cool"
+   ],
+   "correct": 1,
+   "explanation": "Buy things you need that you can afford."
+  },
+  {
+   "id": "FD-E-X10",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "Peer pressure to buy something means...",
+   "options": [
+    "A savings plan",
+    "Feeling pushed to buy because friends have it",
+    "A store sale",
+    "A bank fee"
+   ],
+   "correct": 1,
+   "explanation": "Friends can make us want things we do not need."
+  },
+  {
+   "id": "FD-E-X11",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "Which choice helps your future self?",
+   "options": [
+    "Spending all of it now",
+    "Losing your wallet",
+    "Borrowing without a plan",
+    "Saving part of your money"
+   ],
+   "correct": 3,
+   "explanation": "Saving now means you have money later."
+  },
+  {
+   "id": "FD-E-X12",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "Two notebooks look the same. One costs 2 dollars and one costs 3 dollars. A smart choice is...",
+   "options": [
+    "The 2-dollar notebook",
+    "Both, just because",
+    "The 3-dollar notebook",
+    "Neither, and borrow one forever"
+   ],
+   "correct": 0,
+   "explanation": "If they are the same, pay less."
+  },
+  {
+   "id": "FD-E-X13",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "If you make a money mistake, you should...",
+   "options": [
+    "Hide it and do it again",
+    "Blame others",
+    "Learn from it and make a better plan",
+    "Give up on saving"
+   ],
+   "correct": 2,
+   "explanation": "Mistakes help us learn."
+  },
+  {
+   "id": "FD-E-X14",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "Waiting a day before buying a want helps you...",
+   "options": [
+    "Decide if you really want it",
+    "Forget about your money",
+    "Get it for free",
+    "Pay more"
+   ],
+   "correct": 0,
+   "explanation": "Waiting stops impulse buys."
+  },
+  {
+   "id": "FD-E-X15",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "Which is the best savings goal?",
+   "options": [
+    "Spend everything now",
+    "Save 10 dollars for a book by next month",
+    "Save some money someday",
+    "Never spend anything ever"
+   ],
+   "correct": 1,
+   "explanation": "Good goals say how much and by when."
+  },
+  {
+   "id": "FD-E-X16",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "A wise way to use birthday money is to...",
+   "options": [
+    "Spend it all in one minute",
+    "Hide it and forget about it",
+    "Plan how much to save, spend and share",
+    "Give it to strangers online"
+   ],
+   "correct": 2,
+   "explanation": "A plan helps you use money well."
+  },
+  {
+   "id": "FD-E-X17",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "Which question should you ask before buying?",
+   "options": [
+    "Do I need this, or do I want it?",
+    "How fast can I spend it?",
+    "What color is my money?",
+    "Can I borrow it from a stranger?"
+   ],
+   "correct": 0,
+   "explanation": "Needs come first."
+  },
+  {
+   "id": "FD-E-X18",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "When something costs less for each item because you buy a lot, it is a...",
+   "options": [
+    "Loan",
+    "Bulk deal",
+    "Tax",
+    "Late fee"
+   ],
+   "correct": 1,
+   "explanation": "Buying in bulk can save money on things you use often."
+  },
+  {
+   "id": "FD-E-X19",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "You could buy a 2-dollar snack every day or save that money. After 5 days, how much could you save?",
+   "options": [
+    "7 dollars",
+    "10 dollars",
+    "5 dollars",
+    "2 dollars"
+   ],
+   "correct": 1,
+   "explanation": "2 dollars times 5 days equals 10."
+  },
+  {
+   "id": "FD-E-X20",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "A choice that is good for you and your family is a...",
+   "options": [
+    "Risk",
+    "Debt",
+    "Responsible choice",
+    "Impulse buy"
+   ],
+   "correct": 2,
+   "explanation": "Responsible choices think about others and the future."
+  },
+  {
+   "id": "FD-E-X21",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "Two toys cost the same. A good way to choose is to pick...",
+   "options": [
+    "The one an ad shows",
+    "The one that is louder",
+    "The one in the bigger box",
+    "The one you will use more"
+   ],
+   "correct": 3,
+   "explanation": "Getting more use means better value."
+  },
+  {
+   "id": "FD-E-X22",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "Which shows good planning?",
+   "options": [
+    "Borrowing on the day",
+    "Saving for a gift weeks before a birthday",
+    "Buying the gift with money you do not have",
+    "Forgetting the birthday"
+   ],
+   "correct": 1,
+   "explanation": "Planning ahead means you are ready."
+  },
+  {
+   "id": "FD-E-X23",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "Because money is limited, people must...",
+   "options": [
+    "Borrow forever",
+    "Make choices",
+    "Never spend",
+    "Buy everything"
+   ],
+   "correct": 1,
+   "explanation": "We cannot have everything, so we choose."
+  },
+  {
+   "id": "FD-E-X24",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "A family saves a little each month for a trip. This is an example of...",
+   "options": [
+    "A scam",
+    "Taking on debt",
+    "Planning ahead",
+    "An impulse buy"
+   ],
+   "correct": 2,
+   "explanation": "Saving over time pays for big plans."
+  },
+  {
+   "id": "FD-E-X25",
+   "topic": "Financial Decision Making",
+   "band": "K-5",
+   "question": "When you get money, a good habit is to...",
+   "options": [
+    "Spend it all first",
+    "Lose it",
+    "Save some first",
+    "Lend all of it to anyone who asks"
+   ],
+   "correct": 2,
+   "explanation": "Paying yourself first builds savings."
+  },
+  {
+   "id": "ES-M-X01",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "A 60-dollar jacket is 30 percent off. What is the sale price?",
+   "options": [
+    "42 dollars",
+    "30 dollars",
+    "18 dollars",
+    "57 dollars"
+   ],
+   "correct": 0,
+   "explanation": "30 percent of 60 is 18, and 60 minus 18 is 42."
+  },
+  {
+   "id": "ES-M-X02",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "Compound interest on savings means you earn interest on...",
+   "options": [
+    "Nothing after the first year",
+    "Only the money you withdraw",
+    "Only your first deposit",
+    "Both your deposits and the interest already earned"
+   ],
+   "correct": 3,
+   "explanation": "Interest on interest makes savings grow faster."
+  },
+  {
+   "id": "ES-M-X03",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "Which is a variable expense?",
+   "options": [
+    "Monthly rent",
+    "A fixed car payment",
+    "Groceries",
+    "A phone plan with a set price"
+   ],
+   "correct": 2,
+   "explanation": "Variable expenses change from month to month."
+  },
+  {
+   "id": "ES-M-X04",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "If you save 25 dollars a month, how much will you have after 2 years, before interest?",
+   "options": [
+    "600 dollars",
+    "300 dollars",
+    "50 dollars",
+    "500 dollars"
+   ],
+   "correct": 0,
+   "explanation": "2 years is 24 months, and 25 times 24 is 600."
+  },
+  {
+   "id": "ES-M-X05",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "A high-yield savings account usually...",
+   "options": [
+    "Pays no interest at all",
+    "Charges you interest to save",
+    "Pays more interest than a regular savings account",
+    "Is a type of stock"
+   ],
+   "correct": 2,
+   "explanation": "Many online banks offer higher rates on savings."
+  },
+  {
+   "id": "ES-M-X06",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "In the US, FDIC insurance protects bank deposits up to...",
+   "options": [
+    "10,000 dollars per year",
+    "Any amount, with no limit",
+    "1,000 dollars in total",
+    "250,000 dollars per depositor, per bank, per account type"
+   ],
+   "correct": 3,
+   "explanation": "The FDIC covers up to 250,000 dollars for each depositor at each insured bank, for each ownership category."
+  },
+  {
+   "id": "ES-M-X07",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "Comparison shopping means...",
+   "options": [
+    "Buying the most expensive item",
+    "Checking price and quality at several sellers before buying",
+    "Shopping only when there is a sale",
+    "Buying the first thing you see"
+   ],
+   "correct": 1,
+   "explanation": "Comparing helps you find the best value."
+  },
+  {
+   "id": "ES-M-X08",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "Which is a sign of lifestyle inflation?",
+   "options": [
+    "Spending more every time your income goes up",
+    "Keeping the same budget",
+    "Paying off debt faster",
+    "Saving part of each raise"
+   ],
+   "correct": 0,
+   "explanation": "Lifestyle inflation means spending rises with income, so savings do not."
+  },
+  {
+   "id": "ES-M-X09",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "A 50-dollar purchase with 6 percent sales tax costs...",
+   "options": [
+    "53 dollars",
+    "59 dollars",
+    "56 dollars",
+    "50.60 dollars"
+   ],
+   "correct": 0,
+   "explanation": "6 percent of 50 is 3, so the total is 53."
+  },
+  {
+   "id": "ES-M-X10",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "Which usually earns the most interest?",
+   "options": [
+    "A checking account with no interest",
+    "A certificate of deposit (CD) held until it matures",
+    "Cash in a drawer",
+    "A gift card"
+   ],
+   "correct": 1,
+   "explanation": "CDs pay more because you agree to leave the money in."
+  },
+  {
+   "id": "ES-M-X11",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "A certificate of deposit usually requires you to...",
+   "options": [
+    "Buy stocks",
+    "Leave your money in for a set time",
+    "Borrow money first",
+    "Pay a monthly premium"
+   ],
+   "correct": 1,
+   "explanation": "Taking money out early usually means a penalty."
+  },
+  {
+   "id": "ES-M-X12",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "Your take-home pay is 2,000 dollars. Under the 50/30/20 guideline, about how much goes to savings?",
+   "options": [
+    "400 dollars",
+    "1,000 dollars",
+    "200 dollars",
+    "600 dollars"
+   ],
+   "correct": 0,
+   "explanation": "20 percent of 2,000 is 400."
+  },
+  {
+   "id": "ES-M-X13",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "With 3 percent inflation, something that cost 100 dollars last year costs about...",
+   "options": [
+    "97 dollars",
+    "130 dollars",
+    "103 dollars",
+    "300 dollars"
+   ],
+   "correct": 2,
+   "explanation": "3 percent of 100 is 3."
+  },
+  {
+   "id": "ES-M-X14",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "A sinking fund is...",
+   "options": [
+    "Money lost in a bad investment",
+    "Money saved bit by bit for a known future cost",
+    "A loan that grows over time",
+    "A fee for closing an account"
+   ],
+   "correct": 1,
+   "explanation": "Saving a little each month for something like a new phone is a sinking fund."
+  },
+  {
+   "id": "ES-M-X15",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "An overdraft happens when...",
+   "options": [
+    "You spend more than is in your checking account",
+    "You pay a bill early",
+    "You save too much",
+    "Your interest rate goes up"
+   ],
+   "correct": 0,
+   "explanation": "Overdrafts often come with fees."
+  },
+  {
+   "id": "ES-M-X16",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "Buying a used phone instead of a new one is an example of...",
+   "options": [
+    "Taking on debt",
+    "Lifestyle inflation",
+    "Impulse buying",
+    "Spending wisely to lower costs"
+   ],
+   "correct": 3,
+   "explanation": "Used items often do the same job for less."
+  },
+  {
+   "id": "ES-M-X17",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "Which helps you track your spending?",
+   "options": [
+    "Guessing at the end of the month",
+    "Writing down every purchase in an app or notebook",
+    "Throwing away receipts",
+    "Paying cash without counting"
+   ],
+   "correct": 1,
+   "explanation": "You can only manage what you measure."
+  },
+  {
+   "id": "ES-M-X18",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "\"Buy now, pay later\" plans can be risky because...",
+   "options": [
+    "They never have fees",
+    "They are always cheaper",
+    "It is easy to spend more than you can afford",
+    "They pay you interest"
+   ],
+   "correct": 2,
+   "explanation": "Small payments can hide how much you are really spending, and late fees can add up."
+  },
+  {
+   "id": "ES-M-X19",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "You save 200 dollars at 5 percent simple interest per year. How much interest after 1 year?",
+   "options": [
+    "205 dollars",
+    "10 dollars",
+    "20 dollars",
+    "5 dollars"
+   ],
+   "correct": 1,
+   "explanation": "5 percent of 200 is 10."
+  },
+  {
+   "id": "ES-M-X20",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "A budget surplus means...",
+   "options": [
+    "Your income is more than your spending",
+    "You owe money",
+    "Your spending is more than your income",
+    "Your income is zero"
+   ],
+   "correct": 0,
+   "explanation": "A surplus is money left over to save."
+  },
+  {
+   "id": "ES-M-X21",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "A budget deficit means...",
+   "options": [
+    "You saved too much",
+    "Your spending is more than your income",
+    "Your income is more than your spending",
+    "You have no expenses"
+   ],
+   "correct": 1,
+   "explanation": "A deficit means you are short and may need to borrow."
+  },
+  {
+   "id": "ES-M-X22",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "In personal finance, liquidity means how easily...",
+   "options": [
+    "Something can be turned into cash",
+    "A price goes up",
+    "A store restocks",
+    "A loan is paid off"
+   ],
+   "correct": 0,
+   "explanation": "Cash is the most liquid; a house is not very liquid."
+  },
+  {
+   "id": "ES-M-X23",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "Which is the most liquid?",
+   "options": [
+    "A rare painting",
+    "A house",
+    "Money in a checking account",
+    "A car"
+   ],
+   "correct": 2,
+   "explanation": "You can use checking account money right away."
+  },
+  {
+   "id": "ES-M-X24",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "Automatic transfers to savings help because...",
+   "options": [
+    "You save before you can spend the money",
+    "They stop you from ever using money",
+    "They lower your income",
+    "They cost more"
+   ],
+   "correct": 0,
+   "explanation": "Automating saving makes it a habit."
+  },
+  {
+   "id": "ES-M-X25",
+   "topic": "Spending and Saving",
+   "band": "6-8",
+   "question": "A store offers 10 percent off today if you open its credit card. A risk is...",
+   "options": [
+    "It is a savings account",
+    "You can never use the card",
+    "High interest if you carry a balance",
+    "Prices drop forever"
+   ],
+   "correct": 2,
+   "explanation": "Store cards often have high interest rates."
+  },
+  {
+   "id": "CD-M-X01",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "A credit report lists...",
+   "options": [
+    "Your height and weight",
+    "Every cash purchase you make",
+    "Your borrowing and payment history",
+    "Your school grades"
+   ],
+   "correct": 2,
+   "explanation": "Lenders read credit reports to decide whether to lend."
+  },
+  {
+   "id": "CD-M-X02",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "In the US, you can get your credit reports for free at...",
+   "options": [
+    "Social media",
+    "Any store you shop at",
+    "AnnualCreditReport.com",
+    "Your school office"
+   ],
+   "correct": 2,
+   "explanation": "This is the official site for free reports from the three credit bureaus."
+  },
+  {
+   "id": "CD-M-X03",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "Credit utilization is...",
+   "options": [
+    "How much of your available credit you are using",
+    "How many cards you own",
+    "Your monthly income",
+    "Your bank's interest rate"
+   ],
+   "correct": 0,
+   "explanation": "Lower utilization usually helps your score."
+  },
+  {
+   "id": "CD-M-X04",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "A card has a 1,000-dollar limit and a 300-dollar balance. What is the utilization?",
+   "options": [
+    "3 percent",
+    "300 percent",
+    "30 percent",
+    "70 percent"
+   ],
+   "correct": 2,
+   "explanation": "300 divided by 1,000 is 0.30, or 30 percent."
+  },
+  {
+   "id": "CD-M-X05",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "Which usually helps build a good credit score?",
+   "options": [
+    "Missing payments",
+    "Paying every bill on time",
+    "Opening many cards at once",
+    "Using the full limit on every card"
+   ],
+   "correct": 1,
+   "explanation": "Payment history is the biggest part of most credit scores."
+  },
+  {
+   "id": "CD-M-X06",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "A grace period on a credit card is...",
+   "options": [
+    "Free extra credit",
+    "Time to pay the full balance before interest is charged on purchases",
+    "A fee for paying late",
+    "The day the card expires"
+   ],
+   "correct": 1,
+   "explanation": "Paying the full statement balance by the due date avoids interest on purchases."
+  },
+  {
+   "id": "CD-M-X07",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "Interest charged only on the original amount borrowed is called...",
+   "options": [
+    "Simple interest",
+    "A dividend",
+    "A premium",
+    "Compound interest"
+   ],
+   "correct": 0,
+   "explanation": "Compound interest also charges interest on interest."
+  },
+  {
+   "id": "CD-M-X08",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "A borrower with a higher credit score usually gets...",
+   "options": [
+    "Higher interest rates",
+    "Free money",
+    "Lower interest rates",
+    "No loans at all"
+   ],
+   "correct": 2,
+   "explanation": "Lenders see less risk, so they charge less."
+  },
+  {
+   "id": "CD-M-X09",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "A 300-dollar balance at 20 percent simple interest for one year costs how much interest?",
+   "options": [
+    "20 dollars",
+    "30 dollars",
+    "600 dollars",
+    "60 dollars"
+   ],
+   "correct": 3,
+   "explanation": "20 percent of 300 is 60."
+  },
+  {
+   "id": "CD-M-X10",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "An unsecured loan is...",
+   "options": [
+    "Paid back by the government",
+    "Backed by a house",
+    "Not backed by collateral",
+    "Always interest-free"
+   ],
+   "correct": 2,
+   "explanation": "Credit cards and most personal loans are unsecured."
+  },
+  {
+   "id": "CD-M-X11",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "Which is an example of collateral?",
+   "options": [
+    "A library card",
+    "A car for a car loan",
+    "Your job title",
+    "Your credit score"
+   ],
+   "correct": 1,
+   "explanation": "The lender can take the collateral if you stop paying."
+  },
+  {
+   "id": "CD-M-X12",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "Repossession can happen when...",
+   "options": [
+    "You save money",
+    "You pay the loan early",
+    "You stop paying a loan backed by property",
+    "You check your credit report"
+   ],
+   "correct": 2,
+   "explanation": "The lender takes back the car or item."
+  },
+  {
+   "id": "CD-M-X13",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "A credit limit is...",
+   "options": [
+    "The interest you earn",
+    "Your monthly income",
+    "The most you can borrow on a card",
+    "The least you must spend"
+   ],
+   "correct": 2,
+   "explanation": "Going near your limit can lower your score."
+  },
+  {
+   "id": "CD-M-X14",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "Bankruptcy is...",
+   "options": [
+    "A bank holiday",
+    "A legal process for people who cannot pay their debts",
+    "A type of savings account",
+    "A way to raise your credit score"
+   ],
+   "correct": 1,
+   "explanation": "Bankruptcy can stay on a credit report for up to 10 years."
+  },
+  {
+   "id": "CD-M-X15",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "Identity theft can hurt your credit because...",
+   "options": [
+    "It pays off your debts",
+    "Thieves may open accounts in your name",
+    "It lowers your interest rates",
+    "It raises your income"
+   ],
+   "correct": 1,
+   "explanation": "Unpaid fraud accounts can show up on your report."
+  },
+  {
+   "id": "CD-M-X16",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "A balance transfer moves...",
+   "options": [
+    "Debt from one credit card to another",
+    "Money from savings to checking",
+    "Stocks into bonds",
+    "Pay from your employer"
+   ],
+   "correct": 0,
+   "explanation": "People do this to get a lower rate, but there is often a fee."
+  },
+  {
+   "id": "CD-M-X17",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "A minimum payment is...",
+   "options": [
+    "The smallest amount you must pay to stay current",
+    "A deposit into savings",
+    "The full balance",
+    "Your monthly income"
+   ],
+   "correct": 0,
+   "explanation": "Paying only the minimum keeps you in debt longer."
+  },
+  {
+   "id": "CD-M-X18",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "The \"avalanche\" way of paying off debt pays extra first on...",
+   "options": [
+    "The debt with the highest interest rate",
+    "The newest debt",
+    "The debt with the smallest balance",
+    "Debt owed to friends"
+   ],
+   "correct": 0,
+   "explanation": "This saves the most money on interest."
+  },
+  {
+   "id": "CD-M-X19",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "The \"snowball\" way of paying off debt pays extra first on...",
+   "options": [
+    "The oldest debt",
+    "The debt with the smallest balance",
+    "The debt with the highest interest rate",
+    "The largest debt"
+   ],
+   "correct": 1,
+   "explanation": "Quick wins can keep people motivated."
+  },
+  {
+   "id": "CD-M-X20",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "The total cost of a loan includes...",
+   "options": [
+    "Only the amount borrowed",
+    "Only the interest",
+    "The amount borrowed plus interest and fees",
+    "Only one monthly payment"
+   ],
+   "correct": 2,
+   "explanation": "Looking at total cost shows what borrowing really costs."
+  },
+  {
+   "id": "CD-M-X21",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "Which is revolving credit?",
+   "options": [
+    "A credit card",
+    "A mortgage",
+    "A car loan",
+    "A student loan"
+   ],
+   "correct": 0,
+   "explanation": "You can borrow, repay and borrow again up to a limit."
+  },
+  {
+   "id": "CD-M-X22",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "An installment loan is paid back...",
+   "options": [
+    "With interest only, never the loan itself",
+    "All at once, whenever you like",
+    "In regular payments over a set time",
+    "By the lender"
+   ],
+   "correct": 2,
+   "explanation": "Car loans and mortgages are installment loans."
+  },
+  {
+   "id": "CD-M-X23",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "A cash advance on a credit card usually...",
+   "options": [
+    "Has high fees and charges interest right away",
+    "Is free",
+    "Raises your credit score",
+    "Earns you interest"
+   ],
+   "correct": 0,
+   "explanation": "Cash advances are one of the most expensive ways to borrow."
+  },
+  {
+   "id": "CD-M-X24",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "A co-signer's credit can be hurt if...",
+   "options": [
+    "The borrower pays early",
+    "The borrower saves money",
+    "The main borrower misses payments",
+    "The loan is paid off"
+   ],
+   "correct": 2,
+   "explanation": "The co-signer is responsible for the debt too."
+  },
+  {
+   "id": "CD-M-X25",
+   "topic": "Credit and Debt",
+   "band": "6-8",
+   "question": "Rent-to-own stores often cost more because...",
+   "options": [
+    "They have no fees",
+    "They only sell new items",
+    "All the payments add up to much more than the price",
+    "They pay you interest"
+   ],
+   "correct": 2,
+   "explanation": "Always compare the total of the payments with the store price."
+  },
+  {
+   "id": "EI-M-X01",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "You earn 15 dollars an hour and work 20 hours. What is your gross pay?",
+   "options": [
+    "35 dollars",
+    "300 dollars",
+    "150 dollars",
+    "200 dollars"
+   ],
+   "correct": 1,
+   "explanation": "15 times 20 equals 300."
+  },
+  {
+   "id": "EI-M-X02",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "You earn 10 dollars an hour and work 2 hours of overtime at time and a half. What is the overtime pay?",
+   "options": [
+    "30 dollars",
+    "25 dollars",
+    "20 dollars",
+    "15 dollars"
+   ],
+   "correct": 0,
+   "explanation": "Time and a half is 15 dollars an hour, times 2 hours."
+  },
+  {
+   "id": "EI-M-X03",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "A pay stub shows...",
+   "options": [
+    "Your school grades",
+    "Your earnings and deductions for a pay period",
+    "Your credit score",
+    "Your bank balance"
+   ],
+   "correct": 1,
+   "explanation": "Check pay stubs to make sure your pay is right."
+  },
+  {
+   "id": "EI-M-X04",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "Income tax is a tax on...",
+   "options": [
+    "Things you buy",
+    "The car you drive",
+    "Gifts you give",
+    "Money you earn"
+   ],
+   "correct": 3,
+   "explanation": "Sales tax is on purchases; income tax is on earnings."
+  },
+  {
+   "id": "EI-M-X05",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "A W-4 form tells your employer...",
+   "options": [
+    "How much federal income tax to withhold",
+    "Your yearly bonus",
+    "Your bank's address",
+    "Your credit score"
+   ],
+   "correct": 0,
+   "explanation": "You fill out a W-4 when you start a job."
+  },
+  {
+   "id": "EI-M-X06",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "A tax refund happens when...",
+   "options": [
+    "You owe more tax",
+    "The bank pays interest",
+    "Your employer pays you extra",
+    "More tax was withheld than you owed"
+   ],
+   "correct": 3,
+   "explanation": "The government returns the extra."
+  },
+  {
+   "id": "EI-M-X07",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "Human capital is...",
+   "options": [
+    "Buildings a company owns",
+    "A type of loan",
+    "Money in a business account",
+    "The skills and knowledge a person has"
+   ],
+   "correct": 3,
+   "explanation": "Investing in skills raises human capital."
+  },
+  {
+   "id": "EI-M-X08",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "Which usually raises earning potential?",
+   "options": [
+    "Changing jobs every week",
+    "Earning a certificate or degree in a needed skill",
+    "Being late often",
+    "Skipping training"
+   ],
+   "correct": 1,
+   "explanation": "In-demand skills usually pay more."
+  },
+  {
+   "id": "EI-M-X09",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "An internship is...",
+   "options": [
+    "A short work experience to learn about a job",
+    "A loan for school",
+    "A retirement account",
+    "A type of tax"
+   ],
+   "correct": 0,
+   "explanation": "Internships build experience and contacts."
+  },
+  {
+   "id": "EI-M-X10",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "The supply of and demand for workers affects...",
+   "options": [
+    "How much a job pays",
+    "Sales tax",
+    "School holidays",
+    "The color of uniforms"
+   ],
+   "correct": 0,
+   "explanation": "Jobs with few qualified workers usually pay more."
+  },
+  {
+   "id": "EI-M-X11",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "Commission is pay based on...",
+   "options": [
+    "How much you sell",
+    "Hours worked only",
+    "Your age",
+    "Years at a company"
+   ],
+   "correct": 0,
+   "explanation": "Many salespeople earn commission."
+  },
+  {
+   "id": "EI-M-X12",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "A side hustle is...",
+   "options": [
+    "A day off",
+    "A type of bank fee",
+    "Extra work outside a main job to earn more",
+    "A tax form"
+   ],
+   "correct": 2,
+   "explanation": "Side hustle income is still taxable."
+  },
+  {
+   "id": "EI-M-X13",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "A Roth IRA is a retirement account where...",
+   "options": [
+    "The bank keeps the money",
+    "Your employer owns the money",
+    "You pay tax now, and qualified withdrawals later are tax-free",
+    "You never pay any tax at all"
+   ],
+   "correct": 2,
+   "explanation": "Roth accounts use money that has already been taxed."
+  },
+  {
+   "id": "EI-M-X14",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "Passive income is...",
+   "options": [
+    "A tax refund",
+    "Money you borrow",
+    "Pay for hourly work",
+    "Money earned with little ongoing work, like rent or dividends"
+   ],
+   "correct": 3,
+   "explanation": "Passive income still usually needs work or money up front."
+  },
+  {
+   "id": "EI-M-X15",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "Which deduction comes out of most paychecks?",
+   "options": [
+    "Property tax",
+    "Tips",
+    "Social Security tax",
+    "Sales tax"
+   ],
+   "correct": 2,
+   "explanation": "Social Security is part of FICA."
+  },
+  {
+   "id": "EI-M-X16",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "A job pays 40,000 dollars a year. About how much is that per month before taxes?",
+   "options": [
+    "About 3,000 dollars",
+    "About 4,000 dollars",
+    "About 3,333 dollars",
+    "About 400 dollars"
+   ],
+   "correct": 2,
+   "explanation": "40,000 divided by 12 months is about 3,333."
+  },
+  {
+   "id": "EI-M-X17",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "Self-employed people must pay...",
+   "options": [
+    "Only property tax",
+    "Only sales tax",
+    "Both the worker's and the employer's share of Social Security and Medicare",
+    "No taxes at all"
+   ],
+   "correct": 2,
+   "explanation": "This is called self-employment tax."
+  },
+  {
+   "id": "EI-M-X18",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "Networking means...",
+   "options": [
+    "Paying bills online",
+    "Building relationships that can lead to job opportunities",
+    "Borrowing from friends",
+    "Only fixing computers"
+   ],
+   "correct": 1,
+   "explanation": "Many jobs are found through people you know."
+  },
+  {
+   "id": "EI-M-X19",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "A job interview is a chance to...",
+   "options": [
+    "Show an employer why you are a good fit",
+    "Ask for a loan",
+    "Get paid early",
+    "Skip training"
+   ],
+   "correct": 0,
+   "explanation": "Prepare, dress neatly and ask good questions."
+  },
+  {
+   "id": "EI-M-X20",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "Paid time off is...",
+   "options": [
+    "A late fee",
+    "A pay cut",
+    "Unpaid days",
+    "Days you are paid even when not working, like vacation"
+   ],
+   "correct": 3,
+   "explanation": "Paid time off is an employee benefit."
+  },
+  {
+   "id": "EI-M-X21",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "Unemployment insurance gives...",
+   "options": [
+    "Free money forever",
+    "Temporary income to eligible workers who lose their job",
+    "Pay raises",
+    "Loans for cars"
+   ],
+   "correct": 1,
+   "explanation": "It helps while people look for new work."
+  },
+  {
+   "id": "EI-M-X22",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "Inflation lowers your real income when...",
+   "options": [
+    "Prices rise faster than your pay",
+    "Your pay rises faster than prices",
+    "Prices fall",
+    "You get a raise bigger than inflation"
+   ],
+   "correct": 0,
+   "explanation": "Real income is what your pay can actually buy."
+  },
+  {
+   "id": "EI-M-X23",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "A raise from 12 to 15 dollars an hour is what percent increase?",
+   "options": [
+    "20 percent",
+    "25 percent",
+    "15 percent",
+    "3 percent"
+   ],
+   "correct": 1,
+   "explanation": "The raise is 3 dollars, and 3 divided by 12 is 25 percent."
+  },
+  {
+   "id": "EI-M-X24",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "A cover letter...",
+   "options": [
+    "Is a tax form",
+    "Is a paycheck",
+    "Lists your bank accounts",
+    "Introduces you and explains why you want the job"
+   ],
+   "correct": 3,
+   "explanation": "It goes with your resume."
+  },
+  {
+   "id": "EI-M-X25",
+   "topic": "Employment and Income",
+   "band": "6-8",
+   "question": "Medicare tax helps pay for...",
+   "options": [
+    "Roads",
+    "Public schools",
+    "Unemployment pay",
+    "Health insurance for people 65 and older"
+   ],
+   "correct": 3,
+   "explanation": "Medicare is part of FICA."
+  },
+  {
+   "id": "IN-M-X01",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "A bear market is...",
+   "options": [
+    "A bank holiday",
+    "A period of falling stock prices",
+    "A period of rising prices",
+    "A market for animals"
+   ],
+   "correct": 1,
+   "explanation": "Bulls charge up; bears swipe down."
+  },
+  {
+   "id": "IN-M-X02",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "An ETF (exchange-traded fund) is...",
+   "options": [
+    "A credit card",
+    "A fund of many investments that trades like a stock",
+    "A savings account",
+    "A single company's bond"
+   ],
+   "correct": 1,
+   "explanation": "ETFs make diversifying easy."
+  },
+  {
+   "id": "IN-M-X03",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "Asset allocation means...",
+   "options": [
+    "Borrowing to invest",
+    "Keeping all money in cash",
+    "Buying only one stock",
+    "Dividing money among stocks, bonds and cash"
+   ],
+   "correct": 3,
+   "explanation": "The mix depends on goals and time horizon."
+  },
+  {
+   "id": "IN-M-X04",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "In general, stocks have...",
+   "options": [
+    "No risk at all",
+    "Guaranteed returns",
+    "Higher risk and higher potential return than bonds",
+    "Lower risk than savings accounts"
+   ],
+   "correct": 2,
+   "explanation": "Over long periods, stocks have usually grown more, with bigger swings."
+  },
+  {
+   "id": "IN-M-X05",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "A portfolio is...",
+   "options": [
+    "All the investments a person owns",
+    "A tax form",
+    "A bank loan",
+    "A single stock"
+   ],
+   "correct": 0,
+   "explanation": "A diversified portfolio holds many investments."
+  },
+  {
+   "id": "IN-M-X06",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "A brokerage account lets you...",
+   "options": [
+    "Get a paycheck",
+    "Buy and sell investments",
+    "Pay taxes",
+    "Borrow money for a house"
+   ],
+   "correct": 1,
+   "explanation": "Brokerages hold stocks, bonds and funds."
+  },
+  {
+   "id": "IN-M-X07",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "Inflation hurts savers when...",
+   "options": [
+    "The interest they earn is lower than inflation",
+    "Their interest is higher than inflation",
+    "Prices fall",
+    "They invest wisely"
+   ],
+   "correct": 0,
+   "explanation": "Their money buys less over time."
+  },
+  {
+   "id": "IN-M-X08",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "1,000 dollars earning 5 percent compounded yearly grows to about how much in 2 years?",
+   "options": [
+    "1,050 dollars",
+    "1,102.50 dollars",
+    "1,100 dollars",
+    "1,200 dollars"
+   ],
+   "correct": 1,
+   "explanation": "Year 1: 1,050. Year 2: 1,050 times 1.05 is 1,102.50."
+  },
+  {
+   "id": "IN-M-X09",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "Rebalancing a portfolio means...",
+   "options": [
+    "Adjusting it back to your target mix",
+    "Selling everything",
+    "Borrowing to invest more",
+    "Buying only one stock"
+   ],
+   "correct": 0,
+   "explanation": "Rebalancing keeps risk where you want it."
+  },
+  {
+   "id": "IN-M-X10",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "A stock pays a 2-dollar dividend per share each year. You own 50 shares. How much do you get in a year?",
+   "options": [
+    "52 dollars",
+    "25 dollars",
+    "100 dollars",
+    "50 dollars"
+   ],
+   "correct": 2,
+   "explanation": "2 times 50 equals 100."
+  },
+  {
+   "id": "IN-M-X11",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "Speculation means...",
+   "options": [
+    "Paying off debt",
+    "Saving in a bank",
+    "Taking big risks hoping for quick profits",
+    "Investing slowly for decades"
+   ],
+   "correct": 2,
+   "explanation": "Speculators can lose a lot quickly."
+  },
+  {
+   "id": "IN-M-X12",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "Why can high fees hurt long-term investing?",
+   "options": [
+    "They raise returns",
+    "They lower returns every year, and that adds up over time",
+    "They lower risk",
+    "They only matter once"
+   ],
+   "correct": 1,
+   "explanation": "A 1 percent fee can cost a lot over decades."
+  },
+  {
+   "id": "IN-M-X13",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "A government bond is...",
+   "options": [
+    "Ownership in the government",
+    "A type of tax",
+    "A stock",
+    "A loan to the government that pays interest"
+   ],
+   "correct": 3,
+   "explanation": "US Treasury bonds are considered very safe."
+  },
+  {
+   "id": "IN-M-X14",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "Buying an investment only because of hype on social media is risky because...",
+   "options": [
+    "Profit is guaranteed",
+    "Posts are always right",
+    "Prices can crash, and posts may be wrong or paid for",
+    "It has no fees"
+   ],
+   "correct": 2,
+   "explanation": "Do your own research."
+  },
+  {
+   "id": "IN-M-X15",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "Volatility describes...",
+   "options": [
+    "How much tax you pay",
+    "How old a company is",
+    "How long a loan lasts",
+    "How much an investment's price moves up and down"
+   ],
+   "correct": 3,
+   "explanation": "Higher volatility means bigger swings."
+  },
+  {
+   "id": "IN-M-X16",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "When a company sells shares to the public for the first time, it is called an...",
+   "options": [
+    "IPO (initial public offering)",
+    "IRA",
+    "ATM",
+    "APR"
+   ],
+   "correct": 0,
+   "explanation": "After an IPO, the shares trade on a stock exchange."
+  },
+  {
+   "id": "IN-M-X17",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "Using the rule of 72, money earning 6 percent doubles in about...",
+   "options": [
+    "72 years",
+    "6 years",
+    "12 years",
+    "20 years"
+   ],
+   "correct": 2,
+   "explanation": "72 divided by 6 is 12."
+  },
+  {
+   "id": "IN-M-X18",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "Cryptocurrency is generally considered...",
+   "options": [
+    "Very volatile and high risk",
+    "Insured like a bank account",
+    "Guaranteed safe",
+    "The same as a savings bond"
+   ],
+   "correct": 0,
+   "explanation": "Crypto prices can swing wildly, and it is not FDIC insured."
+  },
+  {
+   "id": "IN-M-X19",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "You buy a stock at 20 dollars and sell it at 25 dollars. What percent did you gain?",
+   "options": [
+    "5 percent",
+    "20 percent",
+    "25 percent",
+    "45 percent"
+   ],
+   "correct": 2,
+   "explanation": "You gained 5 dollars, and 5 divided by 20 is 25 percent."
+  },
+  {
+   "id": "IN-M-X20",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "A stock market index like the S&P 500 tracks...",
+   "options": [
+    "The price of gold",
+    "The performance of a group of large companies",
+    "Interest rates on loans",
+    "One company only"
+   ],
+   "correct": 1,
+   "explanation": "The S&P 500 follows about 500 large US companies."
+  },
+  {
+   "id": "IN-M-X21",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "Losing money by selling an investment for less than you paid is a...",
+   "options": [
+    "Capital loss",
+    "Premium",
+    "Dividend",
+    "Capital gain"
+   ],
+   "correct": 0,
+   "explanation": "A capital gain is the opposite."
+  },
+  {
+   "id": "IN-M-X22",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "Which investor has the longest time horizon?",
+   "options": [
+    "Someone paying rent tomorrow",
+    "A 65-year-old retiring next year",
+    "Someone buying a car next month",
+    "A 13-year-old saving for retirement"
+   ],
+   "correct": 3,
+   "explanation": "More years means more time to recover from dips."
+  },
+  {
+   "id": "IN-M-X23",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "Real return is...",
+   "options": [
+    "Your return before fees",
+    "Your return after subtracting inflation",
+    "A dividend payment",
+    "Your total deposits"
+   ],
+   "correct": 1,
+   "explanation": "Real return shows how much your buying power grew."
+  },
+  {
+   "id": "IN-M-X24",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "An investment earns 7 percent while inflation is 3 percent. What is the real return?",
+   "options": [
+    "About 4 percent",
+    "About 7 percent",
+    "About 10 percent",
+    "About 21 percent"
+   ],
+   "correct": 0,
+   "explanation": "7 minus 3 is about 4."
+  },
+  {
+   "id": "IN-M-X25",
+   "topic": "Investing",
+   "band": "6-8",
+   "question": "Why research a company before buying its stock?",
+   "options": [
+    "Companies require it",
+    "It lowers the share price",
+    "Research guarantees a profit",
+    "To understand its business, risks and finances"
+   ],
+   "correct": 3,
+   "explanation": "Knowing what you own helps you decide."
+  },
+  {
+   "id": "RI-M-X01",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "A copay is...",
+   "options": [
+    "The full cost of your care",
+    "Your yearly premium",
+    "A refund from insurance",
+    "A fixed amount you pay for a covered health service"
+   ],
+   "correct": 3,
+   "explanation": "For example, 20 dollars for each doctor visit."
+  },
+  {
+   "id": "RI-M-X02",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "Coinsurance is...",
+   "options": [
+    "A savings plan",
+    "A second insurance card",
+    "A free checkup",
+    "The percent of costs you pay after meeting your deductible"
+   ],
+   "correct": 3,
+   "explanation": "With 20 percent coinsurance, you pay 20 percent and the insurer pays 80."
+  },
+  {
+   "id": "RI-M-X03",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "A 1,000-dollar repair is covered, and your deductible is 250 dollars. How much does insurance pay?",
+   "options": [
+    "1,250 dollars",
+    "1,000 dollars",
+    "250 dollars",
+    "750 dollars"
+   ],
+   "correct": 3,
+   "explanation": "You pay the first 250; insurance pays the rest."
+  },
+  {
+   "id": "RI-M-X04",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "An out-of-pocket maximum is...",
+   "options": [
+    "The lowest premium",
+    "The most you pay for covered care in a plan year",
+    "The cost of one visit",
+    "The insurer's profit"
+   ],
+   "correct": 1,
+   "explanation": "After you reach it, the plan pays 100 percent of covered costs."
+  },
+  {
+   "id": "RI-M-X05",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "Auto liability insurance pays for...",
+   "options": [
+    "Gas",
+    "Damage or injuries you cause to others",
+    "Your car loan",
+    "Repairs to your own car only"
+   ],
+   "correct": 1,
+   "explanation": "Most states require liability coverage."
+  },
+  {
+   "id": "RI-M-X06",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "Collision coverage pays for...",
+   "options": [
+    "Theft only",
+    "Injuries to other people",
+    "Oil changes",
+    "Damage to your own car from a crash"
+   ],
+   "correct": 3,
+   "explanation": "Collision covers your car when you hit something."
+  },
+  {
+   "id": "RI-M-X07",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "Comprehensive auto coverage pays for...",
+   "options": [
+    "Speeding tickets",
+    "Regular maintenance",
+    "Gas",
+    "Damage not from a crash, like theft, hail or fire"
+   ],
+   "correct": 3,
+   "explanation": "It covers many non-collision losses."
+  },
+  {
+   "id": "RI-M-X08",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "Self-insuring means...",
+   "options": [
+    "Buying extra insurance",
+    "Asking friends to pay",
+    "Not owning anything",
+    "Paying for a loss yourself from savings"
+   ],
+   "correct": 3,
+   "explanation": "This works for small losses you can afford."
+  },
+  {
+   "id": "RI-M-X09",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "Phishing is...",
+   "options": [
+    "A fishing license",
+    "A type of insurance",
+    "A savings plan",
+    "Tricking people into giving away personal information"
+   ],
+   "correct": 3,
+   "explanation": "Phishing often comes as fake emails or texts."
+  },
+  {
+   "id": "RI-M-X10",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "Which is a strong password habit?",
+   "options": [
+    "Using long, unique passwords and two-step login",
+    "Using the same password everywhere",
+    "Sharing it with friends",
+    "Using your birthday"
+   ],
+   "correct": 0,
+   "explanation": "Unique passwords stop one leak from opening every account."
+  },
+  {
+   "id": "RI-M-X11",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "Risk avoidance means...",
+   "options": [
+    "Not doing an activity so you avoid its risk",
+    "Paying a deductible",
+    "Taking more risk",
+    "Buying insurance"
+   ],
+   "correct": 0,
+   "explanation": "Not driving avoids car-crash risk, for example."
+  },
+  {
+   "id": "RI-M-X12",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "Risk reduction means...",
+   "options": [
+    "Paying more fees",
+    "Taking steps so a loss is less likely or smaller",
+    "Doubling your bet",
+    "Ignoring risk"
+   ],
+   "correct": 1,
+   "explanation": "Smoke detectors and seatbelts reduce risk."
+  },
+  {
+   "id": "RI-M-X13",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "Insurers often charge teen drivers more because...",
+   "options": [
+    "They have more savings",
+    "As a group, teens have more accidents",
+    "They drive newer cars",
+    "They pay in cash"
+   ],
+   "correct": 1,
+   "explanation": "Prices are based on risk."
+  },
+  {
+   "id": "RI-M-X14",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "Life insurance pays...",
+   "options": [
+    "The insured person's medical bills",
+    "Car repairs",
+    "Money to beneficiaries when the insured person dies",
+    "Monthly rent"
+   ],
+   "correct": 2,
+   "explanation": "It replaces income for a family."
+  },
+  {
+   "id": "RI-M-X15",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "A beneficiary is...",
+   "options": [
+    "The insurance agent",
+    "The person who pays the premiums",
+    "The person who receives insurance or account money",
+    "A tax official"
+   ],
+   "correct": 2,
+   "explanation": "You name beneficiaries on policies and accounts."
+  },
+  {
+   "id": "RI-M-X16",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "Whole life insurance is different from term life because it...",
+   "options": [
+    "Lasts for life and builds cash value",
+    "Lasts only a set number of years",
+    "Is always cheaper",
+    "Covers car accidents"
+   ],
+   "correct": 0,
+   "explanation": "Term life covers a set period and usually costs less."
+  },
+  {
+   "id": "RI-M-X17",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "An umbrella policy gives...",
+   "options": [
+    "Protection from rain",
+    "Extra liability coverage above your other policies",
+    "Health coverage only",
+    "A savings account"
+   ],
+   "correct": 1,
+   "explanation": "It covers big lawsuits."
+  },
+  {
+   "id": "RI-M-X18",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "Freezing your credit helps prevent...",
+   "options": [
+    "Earning interest",
+    "Paying your bills",
+    "New accounts being opened in your name",
+    "Using your debit card"
+   ],
+   "correct": 2,
+   "explanation": "A credit freeze is free in the US."
+  },
+  {
+   "id": "RI-M-X19",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "There is a 2 percent chance of a 5,000-dollar loss. What is the expected loss?",
+   "options": [
+    "50 dollars",
+    "10 dollars",
+    "1,000 dollars",
+    "100 dollars"
+   ],
+   "correct": 3,
+   "explanation": "0.02 times 5,000 equals 100."
+  },
+  {
+   "id": "RI-M-X20",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "Spreading your investments across many companies is a way of...",
+   "options": [
+    "Gambling",
+    "Reducing risk",
+    "Taking on debt",
+    "Committing fraud"
+   ],
+   "correct": 1,
+   "explanation": "Diversification limits the damage from one bad investment."
+  },
+  {
+   "id": "RI-M-X21",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "Standard homeowners insurance usually does NOT cover...",
+   "options": [
+    "Flood damage",
+    "Wind damage from a storm",
+    "Fire damage",
+    "Theft of belongings"
+   ],
+   "correct": 0,
+   "explanation": "Flood insurance is bought separately."
+  },
+  {
+   "id": "RI-M-X22",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "Why do premiums often go up after several claims?",
+   "options": [
+    "Claims lower your risk",
+    "Premiums never change",
+    "Insurers like you more",
+    "The insurer sees you as a higher risk"
+   ],
+   "correct": 3,
+   "explanation": "More claims suggest more future claims."
+  },
+  {
+   "id": "RI-M-X23",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "A message says you won a prize but must pay a fee first. You should...",
+   "options": [
+    "Give your bank login",
+    "Pay quickly",
+    "Send gift cards",
+    "Not pay, and report it"
+   ],
+   "correct": 3,
+   "explanation": "Real prizes do not ask you to pay first."
+  },
+  {
+   "id": "RI-M-X24",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "A health savings account (HSA) lets people with certain plans...",
+   "options": [
+    "Invest only in gold",
+    "Save pre-tax money for medical costs",
+    "Skip all premiums",
+    "Get free surgery"
+   ],
+   "correct": 1,
+   "explanation": "HSAs go with high-deductible health plans."
+  },
+  {
+   "id": "RI-M-X25",
+   "topic": "Risk and Insurance",
+   "band": "6-8",
+   "question": "Being underinsured means...",
+   "options": [
+    "Your coverage is too small for a big loss",
+    "You pay no premium",
+    "You have no risk",
+    "You have too much coverage"
+   ],
+   "correct": 0,
+   "explanation": "You would pay the gap yourself."
+  },
+  {
+   "id": "FD-M-X01",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "A cost-benefit analysis compares...",
+   "options": [
+    "Only prices",
+    "Two stores' colors",
+    "Only benefits",
+    "What you gain with what you give up"
+   ],
+   "correct": 3,
+   "explanation": "Choose when benefits outweigh costs."
+  },
+  {
+   "id": "FD-M-X02",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "Thinking \"at the margin\" means looking at...",
+   "options": [
+    "Only the totals",
+    "Nothing but costs",
+    "The extra benefit and cost of one more unit",
+    "What others choose"
+   ],
+   "correct": 2,
+   "explanation": "Is one more hour of work, or one more slice, worth it?"
+  },
+  {
+   "id": "FD-M-X03",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "Anchoring bias happens when...",
+   "options": [
+    "You only buy needs",
+    "You save first",
+    "The first number you see affects your judgment",
+    "You always compare prices"
+   ],
+   "correct": 2,
+   "explanation": "Stores use anchors to make prices look like deals."
+  },
+  {
+   "id": "FD-M-X04",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "A sign that says \"Was 100 dollars, now 60 dollars\" can trick shoppers through...",
+   "options": [
+    "Anchoring on the higher price",
+    "Compound interest",
+    "Sales tax",
+    "Unit pricing"
+   ],
+   "correct": 0,
+   "explanation": "The 100 dollars makes 60 seem cheap, even if it is not a good deal."
+  },
+  {
+   "id": "FD-M-X05",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "Delayed gratification means...",
+   "options": [
+    "Never buying anything",
+    "Spending right away",
+    "Waiting for a bigger reward later instead of a smaller one now",
+    "Borrowing to buy now"
+   ],
+   "correct": 2,
+   "explanation": "It is key to saving and investing."
+  },
+  {
+   "id": "FD-M-X06",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "The total cost of owning a car includes...",
+   "options": [
+    "Only gas",
+    "Only the monthly payment",
+    "The price, insurance, gas, repairs and fees",
+    "Only the sticker price"
+   ],
+   "correct": 2,
+   "explanation": "The sticker price is just the start."
+  },
+  {
+   "id": "FD-M-X07",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "A phone costs 600 dollars up front, or 30 dollars a month for 24 months. The monthly plan costs...",
+   "options": [
+    "30 dollars less",
+    "600 dollars more",
+    "The same",
+    "120 dollars more"
+   ],
+   "correct": 3,
+   "explanation": "30 times 24 is 720, which is 120 more than 600."
+  },
+  {
+   "id": "FD-M-X08",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "Which is a needs-based reason to buy a laptop?",
+   "options": [
+    "You need it for school work",
+    "Your friend just got one",
+    "An influencer recommended it",
+    "It comes in a new color"
+   ],
+   "correct": 0,
+   "explanation": "Needs come before wants."
+  },
+  {
+   "id": "FD-M-X09",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "A brand paying an influencer to post about a product is...",
+   "options": [
+    "Government advice",
+    "An unbiased review",
+    "Always true",
+    "Advertising"
+   ],
+   "correct": 3,
+   "explanation": "Paid posts are ads, even if they look like opinions."
+  },
+  {
+   "id": "FD-M-X10",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "A financial plan should be...",
+   "options": [
+    "Kept secret from everyone",
+    "Based on guesses only",
+    "Written once and never changed",
+    "Reviewed and updated as life changes"
+   ],
+   "correct": 3,
+   "explanation": "Goals and income change over time."
+  },
+  {
+   "id": "FD-M-X11",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "Why compare loan offers?",
+   "options": [
+    "It raises your score",
+    "Interest rates and fees can differ a lot",
+    "Lenders require it",
+    "All loans are the same"
+   ],
+   "correct": 1,
+   "explanation": "A lower rate can save hundreds of dollars."
+  },
+  {
+   "id": "FD-M-X12",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "Herd behavior means...",
+   "options": [
+    "Careful planning",
+    "Saving money",
+    "Doing what others do without your own research",
+    "Comparing prices"
+   ],
+   "correct": 2,
+   "explanation": "Following the crowd can lead to bubbles and losses."
+  },
+  {
+   "id": "FD-M-X13",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "A 30-dollar monthly gym membership used twice a month costs how much per visit?",
+   "options": [
+    "30 dollars",
+    "15 dollars",
+    "2 dollars",
+    "60 dollars"
+   ],
+   "correct": 1,
+   "explanation": "30 divided by 2 visits is 15."
+  },
+  {
+   "id": "FD-M-X14",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "The price of college minus grants and scholarships is called the...",
+   "options": [
+    "Premium",
+    "Net price",
+    "Gross pay",
+    "Dividend"
+   ],
+   "correct": 1,
+   "explanation": "Net price is what a family actually has to pay or borrow."
+  },
+  {
+   "id": "FD-M-X15",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "Present bias means...",
+   "options": [
+    "Saving automatically",
+    "Valuing rewards now much more than rewards later",
+    "Comparing prices",
+    "Planning for retirement"
+   ],
+   "correct": 1,
+   "explanation": "It makes saving hard; automation helps."
+  },
+  {
+   "id": "FD-M-X16",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "A decision-making process usually starts by...",
+   "options": [
+    "Asking a stranger",
+    "Buying something",
+    "Defining the problem or goal",
+    "Picking at random"
+   ],
+   "correct": 2,
+   "explanation": "Then you list options and compare them."
+  },
+  {
+   "id": "FD-M-X17",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "After making a decision, you should...",
+   "options": [
+    "Look back at how it turned out",
+    "Hide the result",
+    "Repeat it no matter what",
+    "Never think about it again"
+   ],
+   "correct": 0,
+   "explanation": "Reviewing helps you decide better next time."
+  },
+  {
+   "id": "FD-M-X18",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "A free trial that turns into a paid subscription can cost you if you...",
+   "options": [
+    "Read the terms",
+    "Set a reminder",
+    "Forget to cancel",
+    "Cancel early"
+   ],
+   "correct": 2,
+   "explanation": "Set a reminder before the trial ends."
+  },
+  {
+   "id": "FD-M-X19",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "Job A pays 15 dollars an hour for 20 hours a week. Job B pays 18 dollars an hour for 15 hours a week. Which pays more each week?",
+   "options": [
+    "They pay the same",
+    "Job B",
+    "Neither pays anything",
+    "Job A"
+   ],
+   "correct": 3,
+   "explanation": "Job A pays 300 dollars and Job B pays 270."
+  },
+  {
+   "id": "FD-M-X20",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "A person owns 5,000 dollars in assets and owes 2,000 dollars. What is their net worth?",
+   "options": [
+    "7,000 dollars",
+    "3,000 dollars",
+    "2,000 dollars",
+    "5,000 dollars"
+   ],
+   "correct": 1,
+   "explanation": "Net worth is assets minus debts."
+  },
+  {
+   "id": "FD-M-X21",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "Which goal follows the SMART method?",
+   "options": [
+    "Save more money",
+    "Save 300 dollars for a bike by June by saving 25 dollars a week",
+    "Be rich someday",
+    "Stop spending forever"
+   ],
+   "correct": 1,
+   "explanation": "It is specific, measurable and has a deadline."
+  },
+  {
+   "id": "FD-M-X22",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "Consumer protection laws help...",
+   "options": [
+    "Companies hide fees",
+    "Banks avoid rules",
+    "Protect buyers from unfair or misleading practices",
+    "Stores raise prices"
+   ],
+   "correct": 2,
+   "explanation": "Agencies like the FTC and CFPB enforce them."
+  },
+  {
+   "id": "FD-M-X23",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "Reading the fine print before signing helps you find...",
+   "options": [
+    "Fees, rules and hidden costs",
+    "Free gifts",
+    "The store's address",
+    "Only coupons"
+   ],
+   "correct": 0,
+   "explanation": "Surprises often hide in the fine print."
+  },
+  {
+   "id": "FD-M-X24",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "An item costs 40 dollars now, or 30 dollars if you wait 2 weeks for a sale. Waiting saves what percent?",
+   "options": [
+    "30 percent",
+    "25 percent",
+    "10 percent",
+    "75 percent"
+   ],
+   "correct": 1,
+   "explanation": "You save 10 dollars, and 10 divided by 40 is 25 percent."
+  },
+  {
+   "id": "FD-M-X25",
+   "topic": "Financial Decision Making",
+   "band": "6-8",
+   "question": "Which choice shows long-term thinking?",
+   "options": [
+    "Spending the whole raise on gadgets",
+    "Borrowing for a vacation",
+    "Investing part of a raise for retirement",
+    "Ignoring your budget"
+   ],
+   "correct": 2,
+   "explanation": "Future you benefits from today's choices."
+  }
+ ]
+}

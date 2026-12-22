@@ -26,6 +26,7 @@ updated at the end of every build phase.
 | Music: the songs (`public/music/`) | **Suno**, made by the student | Wrote the prompts and picked the songs |
 | Music player (`src/music.ts`, `src/ui/MusicToggle.tsx`) | **Claude Code**, at the student's request (2026-11-21) | Chose which song plays where |
 | Phone layout (`src/ui/useStage.ts`, `src/ui/RotatePrompt.tsx`) | **Claude Code**, at the student's request (2026-12-22) | Asked for it and tests it on phones |
+| 300 extra questions (`src/data/questions-extra.json`), **drafts** | **Claude Code**, at the student's request (2026-12-22) | Reviews every question before the demo |
 | Public-name word lists (`src/net/names.ts`) | **Claude Code**, drafted for student review | Reviews the words |
 | Emotes and preset phrases (`src/net/says.ts`) | **Claude Code**, drafted for student review | Reviews the wording |
 | Privacy policy and teacher notice (`public/privacy/`, `public/teacher-notice/`) | **Claude Code**, drafted for NHSQA to review; not legal advice | NHSQA reviews them (contact: nhsqa01@gmail.com) |

@@ -1058,6 +1058,15 @@ and lock the screen sideways; and a web manifest (`public/manifest.webmanifest`,
 doesn't fit; the page uses `100dvh` and no double-tap zoom. E2E test `phone.spec.ts` checks both
 ways of holding the phone.
 
+### More questions (done 2026-12-22)
+
+Players said they kept seeing the same questions: each battle pool had only 11 (15 per topic and
+band, minus the 4 held out for the Money Check). 300 new questions, 25 per topic and band, are in
+`src/data/questions-extra.json` (game-side, edited by hand, ids ending `-Xnn` so they never clash
+with the CSV bank), joined to the imported bank in `src/data/bank.ts`. Battle pools now have 36.
+The Money Check forms are unchanged. **AI-written drafts: Sathvik to review** (the note in the file
+says so). Saves need no migration: a pool's bag picks up the new questions when it next refills.
+
 ## 12. The assets_v2 rebuild (started 2026-11-16)
 
 The pixel art is being replaced by the `assets_v2` set (bold vector cartoon, "Style A"). The prompt

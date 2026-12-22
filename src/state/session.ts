@@ -12,11 +12,11 @@ import { battlePool, draw, pickTopic, poolOf, record, show } from '../core/quest
 import { freshSeed, seeded } from '../core/rng.ts';
 import type { SpellId } from '../core/spells.ts';
 import { ZONE_SPELL } from '../core/spells.ts';
-import type { Question, QuestionFile, Topic } from '../core/types.ts';
+import type { Question, Topic } from '../core/types.ts';
 import { TOPICS } from '../core/types.ts';
 import type { Speaker } from '../data/dialogue.ts';
 import { HELD_OUT } from '../data/moneyCheckForms.ts';
-import questionFile from '../data/questions.json';
+import { BANK } from '../data/bank.ts';
 import { zoneById } from '../data/zones.ts';
 import { item, tameId } from '../data/items.ts';
 import { SCROLL } from '../core/shop.ts';
@@ -24,7 +24,6 @@ import { battleGear } from '../core/gear.ts';
 import { sfx } from '../audio.ts';
 import { slot, useSave } from './save.ts';
 
-const BANK = (questionFile as unknown as QuestionFile).questions;
 const dropOne = (list: string[], id: string) => {
   const i = list.indexOf(id);
   return i < 0 ? list : [...list.slice(0, i), ...list.slice(i + 1)];

@@ -207,7 +207,7 @@ export class RoomScene extends Phaser.Scene {
 
   private blocked(): boolean {
     const s = useSession.getState();
-    return !this.player || this.leaving || s.screen !== 'play' || s.dialogue !== null || s.battle !== null || s.editing || s.panel !== null || s.celebrate !== null || useNet.getState().open !== null;
+    return !this.player || this.leaving || s.screen !== 'play' || s.dialogue !== null || s.battle !== null || s.editing || s.panel !== null || s.celebrate !== null || useNet.getState().open !== null || useNet.getState().ask !== null || useNet.getState().duel !== null;
   }
 
   private tap(x: number, y: number): void {

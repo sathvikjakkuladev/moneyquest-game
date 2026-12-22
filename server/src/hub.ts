@@ -6,6 +6,7 @@ import type { Bucket, ClientMsg, Face, Look, PlayerView, Pose, ServerMsg } from 
 import { pickLook, plausibleMove, take } from '../../src/net/protocol.ts';
 import type { SayKind } from '../../src/net/says.ts';
 import { SAY_HISTORY } from '../../src/net/says.ts';
+import { Duels } from './duels.ts';
 
 /** One thing a player said: kind, index, when, and on which screen. */
 export type Said = [k: SayKind, i: number, at: number, s: string];
@@ -38,6 +39,7 @@ export const MAX_STRIKES = 40;
 export class Hub {
   conns = new Map<number, Conn>();
   dirty = new Set<number>();
+  duels = new Duels();
   private next = 1;
 
   newPid(): number {
@@ -109,11 +111,22 @@ export class Hub {
         report: { targetMemberId: target.memberId, history: target.said.map(([k, i, at, s]) => ({ kind: k === 'e' ? 'emote' : 'phrase', i, at, screen: s })) },
       };
     }
+    if (msg.t === 'duel' || msg.t === 'duelReply' || msg.t === 'duelPick' || msg.t === 'duelQuit') {
+      if (!take(c.other, now, RATES.other[0], RATES.other[1])) return strike();
+      if (msg.t === 'duel') {
+        const t = this.conns.get(msg.id);
+        return { out: this.duels.challenge(pid, msg.id, msg.bet, msg.g, now, !!t && !!c.s && t.s === c.s && !t.b && !c.b) };
+      }
+      if (msg.t === 'duelReply') return { out: this.duels.reply(pid, msg.yes, msg.g, now) };
+      if (msg.t === 'duelPick') return { out: this.duels.pick(pid, msg.i, now) };
+      return { out: this.duels.quit(pid) };
+    }
     if (!take(c.other, now, RATES.other[0], RATES.other[1])) return strike();
 
     if (msg.t === 'screen') {
       const out: Out[] = [];
       if (msg.s !== c.s) {
+        out.push(...this.duels.leave(pid));
         for (const p of this.onScreen(c.s, pid)) out.push({ to: p.pid, msg: { t: 'leave', id: pid } });
         Object.assign(c, { s: msg.s, x: msg.x, y: msg.y, f: msg.f, lastMove: now });
         this.dirty.delete(pid);
@@ -138,7 +151,7 @@ export class Hub {
     if (!c) return [];
     this.conns.delete(pid);
     this.dirty.delete(pid);
-    return this.onScreen(c.s).map((p) => ({ to: p.pid, msg: { t: 'leave', id: pid } }));
+    return [...this.duels.leave(pid), ...this.onScreen(c.s).map((p) => ({ to: p.pid, msg: { t: 'leave' as const, id: pid } }))];
   }
 
   /** The batched position updates since the last flush, one message per player on each busy screen. */

@@ -4,6 +4,7 @@ import type { RoomScene } from './game/scenes/RoomScene.ts';
 import { useSave } from './state/save.ts';
 import { useSession } from './state/session.ts';
 import { bridge, useNet } from './net/bridge.ts';
+import { BANK } from './data/bank.ts';
 
 export function installTestHooks(game: Phaser.Game): void {
   if (!new URLSearchParams(location.search).has('e2e')) return;
@@ -16,6 +17,13 @@ export function installTestHooks(game: Phaser.Game): void {
     teleport: (x: number, y: number) => room()?.teleport(x, y),
     /** Multiplayer: connection status and the classmates on this screen (where they're drawn). */
     net: () => ({ on: bridge.on, status: useNet.getState().status, muted: useNet.getState().muted, says: useNet.getState().says, people: useNet.getState().people, remotes: [...bridge.remotes.values()].map((r) => ({ id: r.id, name: r.name, x: r.x, y: r.y, busy: r.b, look: r.a ?? null, petLook: r.pl ?? null })), labels: [...bridge.labels.entries()] }),
+    /** Duels: the duel as this game sees it, and where the right answer to the current question is shown. */
+    duel: () => useNet.getState().duel,
+    duelRight: () => {
+      const t = useNet.getState().duel?.turn;
+      const q = t && BANK.find((x) => x.id === t.q);
+      return q ? t.o.indexOf(q.correct) : -1;
+    },
     /** Draw order: every sprite (props, people, monsters), with its texture, depth and box. */
     layers: () =>
       (room()?.children.list ?? []).flatMap((o) => {

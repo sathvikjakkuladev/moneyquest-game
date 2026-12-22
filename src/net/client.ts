@@ -4,7 +4,7 @@
 // drops. World players are kept under negative ids so they never clash with classmates.
 // Only loaded when VITE_MP_URL is set.
 import type { Membership } from '../core/save.ts';
-import { bridge, ME, publishGoal, publishPeople, useNet } from './bridge.ts';
+import { bridge, duelLost, ME, publishGoal, publishPeople, useNet } from './bridge.ts';
 import type { Remote, Report } from './bridge.ts';
 import { addSample } from './interp.ts';
 import type { Face, Look, PlayerView, ServerMsg } from './protocol.ts';
@@ -115,6 +115,13 @@ export class ClassConnection {
     this.pingTimer = null;
     this.ws = null;
     for (const id of [...bridge.remotes.keys()]) if (this.mine(id)) bridge.remotes.delete(id);
+    // A duel on this connection can't go on: the bet comes back. A challenge to or from it is off.
+    const n = useNet.getState();
+    if (n.duel && this.mine(n.duel.foe)) {
+      if (n.duel.phase === 'on') duelLost();
+      else if (n.duel.phase === 'waiting') useNet.setState({ duel: { ...n.duel, phase: 'no', why: 2 } });
+    }
+    if (n.ask && this.mine(n.ask.id)) useNet.setState({ ask: null });
     useNet.setState((n) => ({ says: Object.fromEntries(Object.entries(n.says).filter(([id]) => !this.mine(Number(id)))), open: typeof n.open === 'number' && this.mine(n.open) ? null : n.open }));
     publishPeople();
   }
@@ -179,6 +186,58 @@ export class ClassConnection {
     this.send({ t: 'report', id });
   }
 
+  // ── Duels (duel.ts). `id` here is the game's id (negative for world players). ──
+  duel(id: number, bet: number, g: number): void {
+    this.send({ t: 'duel', id: this.sign * id, bet, g });
+  }
+  duelReply(yes: boolean, g: number): void {
+    this.send({ t: 'duelReply', yes, g });
+  }
+  duelPick(i: number): void {
+    this.send({ t: 'duelPick', i });
+  }
+  duelQuit(): void {
+    this.send({ t: 'duelQuit' });
+  }
+
+  private onDuel(msg: Extract<ServerMsg, { t: `duel${string}` }>): void {
+    const n = useNet.getState(), d = n.duel, now = Date.now();
+    const ours = !!d && this.mine(d.foe);
+    switch (msg.t) {
+      case 'duelAsk': {
+        const id = this.key(msg.id);
+        // Already busy (another duel or challenge, or a monster battle): turn it down by itself.
+        if (n.ask || (d && (d.phase === 'waiting' || d.phase === 'on')) || bridge.inBattle()) return this.duelReply(false, 0);
+        useNet.setState({ ask: { id, name: bridge.remotes.get(id)?.name ?? 'A player', bet: msg.bet, at: now }, open: null });
+        return;
+      }
+      case 'duelNo': {
+        const id = this.key(msg.id);
+        if (n.ask?.id === id) useNet.setState({ ask: null });
+        if (d && d.foe === id && d.phase === 'waiting') useNet.setState({ duel: { ...d, phase: 'no', why: msg.why } });
+        return;
+      }
+      case 'duelStart': {
+        const id = this.key(msg.id);
+        bridge.coins(-msg.bet);
+        useNet.setState({ ask: null, open: null, duel: { foe: id, name: bridge.remotes.get(id)?.name ?? d?.name ?? n.ask?.name ?? 'A player', bet: msg.bet, phase: 'on', hp: [msg.hp, msg.hp], seen: now } });
+        return;
+      }
+      case 'duelTurn':
+        if (ours && d!.phase === 'on') useNet.setState({ duel: { ...d!, turn: { mine: msg.mine, q: msg.q, o: msg.o, ms: msg.ms, at: now }, hit: undefined, seen: now } });
+        return;
+      case 'duelHit':
+        if (ours && d!.phase === 'on') useNet.setState({ duel: { ...d!, hit: { mine: msg.mine, pick: msg.pick, c: msg.c }, hp: msg.hp, seen: now } });
+        return;
+      case 'duelEnd':
+        if (!ours || d!.phase !== 'on') return;
+        if (msg.r === 1) bridge.coins(2 * d!.bet); // both bets
+        else if (msg.r === 2) bridge.coins(d!.bet); // a tie: your bet back
+        useNet.setState({ duel: { ...d!, phase: 'over', r: msg.r, left: msg.left, seen: now } });
+        return;
+    }
+  }
+
   private remote(p: PlayerView, now: number): Remote {
     return { id: this.key(p.id), name: p.n, world: !!this.world, s: p.s, x: p.x, y: p.y, f: p.f, ...pickLook(p), samples: [{ t: now, x: p.x, y: p.y }] };
   }
@@ -236,6 +295,14 @@ export class ClassConnection {
         return;
       case 'goal':
         publishGoal({ n: msg.n, of: msg.of });
+        return;
+      case 'duelAsk':
+      case 'duelNo':
+      case 'duelStart':
+      case 'duelTurn':
+      case 'duelHit':
+      case 'duelEnd':
+        this.onDuel(msg);
         return;
     }
     publishPeople();

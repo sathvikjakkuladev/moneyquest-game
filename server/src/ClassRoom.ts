@@ -5,6 +5,7 @@ import { DurableObject } from 'cloudflare:workers';
 import { CLOSE, MAX_MESSAGE, parseClient, BATCH_MS } from '../../src/net/protocol.ts';
 import { sha256 } from './crypto.ts';
 import type { Env } from './env.ts';
+import { TICK_MS } from './duels.ts';
 import type { Conn, Member, Out } from './hub.ts';
 import { Hub } from './hub.ts';
 import { goalFor } from './progress.ts';
@@ -24,6 +25,7 @@ const HELLO_TIMEOUT_MS = 5000;
 export class ClassRoom extends DurableObject<Env> {
   hub = new Hub();
   timer: ReturnType<typeof setTimeout> | null = null;
+  duelTimer: ReturnType<typeof setTimeout> | null = null;
 
   constructor(ctx: DurableObjectState, env: Env) {
     super(ctx, env);
@@ -90,6 +92,7 @@ export class ClassRoom extends DurableObject<Env> {
         .run();
     }
     if (this.hub.dirty.size && !this.timer) this.timer = setTimeout(() => this.flush(), BATCH_MS);
+    this.duelTick();
   }
 
   override async webSocketClose(ws: WebSocket, code: number): Promise<void> {
@@ -135,6 +138,16 @@ export class ClassRoom extends DurableObject<Env> {
   private drop(ws: WebSocket): void {
     const a = ws.deserializeAttachment() as Attachment | null;
     if (a) this.send(this.hub.leave(a.pid));
+  }
+
+  /** Duels need timeouts (unanswered challenges and questions): tick while any are going on. */
+  private duelTick(): void {
+    if (this.duelTimer || !this.hub?.duels.active) return;
+    this.duelTimer = setTimeout(() => {
+      this.duelTimer = null;
+      if (this.hub) this.send(this.hub.duels.tick(Date.now()));
+      this.duelTick();
+    }, TICK_MS);
   }
 
   private flush(): void {

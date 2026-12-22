@@ -11,6 +11,7 @@ import { sfx } from '../audio.ts';
 import { useSave } from '../state/save.ts';
 import { useSession } from '../state/session.ts';
 import type { Stage } from './useStage.ts';
+import { DuelAskBox, DuelPicker, DuelScreen } from './Duel.tsx';
 
 export default function OnlineLayer({ stage }: { stage: Stage }) {
   const people = useNet((s) => s.people);
@@ -81,7 +82,9 @@ export default function OnlineLayer({ stage }: { stage: Stage }) {
         <button className="btn pointer-events-auto absolute bottom-3 right-3" onClick={() => useNet.setState({ open: 'say' })} aria-label="Say something to classmates"><span className="text-3xl leading-none">💬</span></button>
       )}
       {open === 'say' && !blocked && <Picker />}
-      {menuFor && !blocked && <PlayerMenu id={menuFor.id} name={menuFor.name} world={menuFor.world} />}
+      {menuFor && !blocked && <PlayerMenu id={menuFor.id} name={menuFor.name} world={menuFor.world} busy={menuFor.busy} />}
+      <DuelAskBox />
+      <DuelScreen />
     </div>
   );
 }
@@ -195,8 +198,8 @@ function Picker() {
   );
 }
 
-/** Tap a classmate: mute them on this device, or report them to the teacher. */
-function PlayerMenu({ id, name, world }: { id: number; name: string; world: boolean }) {
+/** Tap a classmate: challenge them to a duel, mute them on this device, or report them to the teacher. */
+function PlayerMenu({ id, name, world, busy }: { id: number; name: string; world: boolean; busy: boolean }) {
   // Open-world guests have no teacher: their reports go to the Make Bank safety team only.
   const inClass = useSave((s) => (s.active === null ? false : !!s.slots[s.active]?.online));
   const hidden = useNet((s) => s.hidden.includes(name));
@@ -211,7 +214,7 @@ function PlayerMenu({ id, name, world }: { id: number; name: string; world: bool
   };
   return (
     <div className="pointer-events-auto absolute inset-0 flex items-center justify-center bg-black/40 p-3" role="dialog" aria-label={name} onClick={(e) => e.target === e.currentTarget && close()}>
-      <div className="panel flex w-[min(26rem,100%)] flex-col gap-3 p-4">
+      <div className="panel flex max-h-full w-[min(28rem,100%)] flex-col gap-3 overflow-auto p-4">
         <div className="flex items-center justify-between gap-2">
           <h2 className="text-2xl font-bold">{name}</h2>
           <button className="btn btn-quiet" onClick={close} aria-label="Close">✕</button>
@@ -228,6 +231,7 @@ function PlayerMenu({ id, name, world }: { id: number; name: string; world: bool
           </>
         ) : (
           <>
+            <DuelPicker id={id} name={name} busy={busy} />
             <button className="btn" onClick={() => setHidden(!hidden)} aria-pressed={hidden}>
               {hidden ? `🔈 Unmute ${name}` : `🔇 Mute ${name}`}
             </button>

@@ -6,6 +6,7 @@
 // into the lists in says.ts.
 import type { SayKind } from './says.ts';
 import { sayValid } from './says.ts';
+import { BETS, validOrder, validQuestionId } from './duel.ts';
 
 /** Every screen a player can be on ('' = not on a screen: world map, title, loading). */
 export const SCREENS = [
@@ -51,7 +52,15 @@ export type ClientMsg =
   | ({ t: 'screen' } & Pose)
   | ({ t: 'look' } & Look)
   | { t: 'say'; k: SayKind; i: number }
-  | { t: 'report'; id: number };
+  | { t: 'report'; id: number }
+  /** Duels (duel.ts): challenge player `id` with a bet; `g` is your grade band (0 K-5, 1 6-8). */
+  | { t: 'duel'; id: number; bet: number; g: number }
+  /** Answer the challenge you were sent: yes or no, with your grade band. */
+  | { t: 'duelReply'; yes: boolean; g: number }
+  /** Your answer on your turn: the option's place as shown (0-3). */
+  | { t: 'duelPick'; i: number }
+  /** Call off your challenge, or give up the duel. */
+  | { t: 'duelQuit' };
 
 /** A player as other players see them. `id` is a small number the server hands out per connection. */
 export interface PlayerView extends Pose, Look { id: number; n: string }
@@ -71,7 +80,19 @@ export type ServerMsg =
   /** This week's class goal: `n` correct answers of `of`. */
   | { t: 'goal'; n: number; of: number }
   /** World mode is on (or off) for you: your class's setting, unless the admin blocked you. */
-  | { t: 'world'; on: boolean };
+  | { t: 'world'; on: boolean }
+  /** Player `id` challenges you to a duel for `bet` coins each. */
+  | { t: 'duelAsk'; id: number; bet: number }
+  /** A challenge (yours, or one to you) didn't start; `why` is a DUEL_NO value. */
+  | { t: 'duelNo'; id: number; why: number }
+  /** The duel with `id` started: both bets are in. */
+  | { t: 'duelStart'; id: number; bet: number; hp: number }
+  /** A new turn: whose it is, the question id and the order to show its options in. */
+  | { t: 'duelTurn'; mine: boolean; q: string; o: number[]; ms: number }
+  /** The answer on that turn: the place picked (-1 = time ran out), the right place, hearts after it [you, them]. */
+  | { t: 'duelHit'; mine: boolean; pick: number; c: number; hp: [number, number] }
+  /** The duel is over: a DUEL_END value; `left` when the other player gave up or went away. */
+  | { t: 'duelEnd'; r: number; left: boolean };
 
 /** WebSocket close codes the server uses. The client stops reconnecting on 4001 and 4003; on a world
  *  screen, 4009 means "this shard is full, try the next" and 4010 means "world mode isn't on for you". */
@@ -140,10 +161,22 @@ export function parseClient(raw: unknown): ClientMsg | null {
       return sayValid(o.k, o.i) ? { t: 'say', k: o.k as SayKind, i: o.i as number } : null;
     case 'report':
       return pid(o.id) ? { t: 'report', id: o.id as number } : null;
+    case 'duel':
+      return pid(o.id) && (BETS as readonly unknown[]).includes(o.bet) && band(o.g) ? { t: 'duel', id: o.id as number, bet: o.bet as number, g: o.g as number } : null;
+    case 'duelReply':
+      return typeof o.yes === 'boolean' && band(o.g) ? { t: 'duelReply', yes: o.yes, g: o.g as number } : null;
+    case 'duelPick':
+      return o.i === 0 || o.i === 1 || o.i === 2 || o.i === 3 ? { t: 'duelPick', i: o.i } : null;
+    case 'duelQuit':
+      return { t: 'duelQuit' };
     default:
       return null;
   }
 }
+
+const band = (v: unknown): boolean => v === 0 || v === 1;
+const place = (v: unknown, min: number): boolean => typeof v === 'number' && Number.isInteger(v) && v >= min && v <= 3;
+const hearts = (v: unknown): boolean => typeof v === 'number' && Number.isInteger(v) && v >= 0 && v <= 10;
 
 const count = (v: unknown): boolean => typeof v === 'number' && Number.isInteger(v) && v >= 0 && v < 1e9;
 const pid = (v: unknown): boolean => typeof v === 'number' && Number.isInteger(v) && v > 0 && v < 2 ** 31;
@@ -204,6 +237,22 @@ export function parseServer(raw: unknown): ServerMsg | null {
       return typeof o.on === 'boolean' ? { t: 'world', on: o.on } : null;
     case 'goal':
       return count(o.n) && count(o.of) && (o.of as number) > 0 ? { t: 'goal', n: o.n as number, of: o.of as number } : null;
+    case 'duelAsk':
+      return pid(o.id) && (BETS as readonly unknown[]).includes(o.bet) ? { t: 'duelAsk', id: o.id as number, bet: o.bet as number } : null;
+    case 'duelNo':
+      return pid(o.id) && count(o.why) ? { t: 'duelNo', id: o.id as number, why: o.why as number } : null;
+    case 'duelStart':
+      return pid(o.id) && (BETS as readonly unknown[]).includes(o.bet) && hearts(o.hp) ? { t: 'duelStart', id: o.id as number, bet: o.bet as number, hp: o.hp as number } : null;
+    case 'duelTurn':
+      return typeof o.mine === 'boolean' && validQuestionId(o.q) && validOrder(o.o) && count(o.ms) ? { t: 'duelTurn', mine: o.mine, q: o.q, o: o.o, ms: o.ms as number } : null;
+    case 'duelHit': {
+      const hp = o.hp;
+      return typeof o.mine === 'boolean' && place(o.pick, -1) && place(o.c, 0) && Array.isArray(hp) && hp.length === 2 && hearts(hp[0]) && hearts(hp[1])
+        ? { t: 'duelHit', mine: o.mine, pick: o.pick as number, c: o.c as number, hp: [hp[0] as number, hp[1] as number] }
+        : null;
+    }
+    case 'duelEnd':
+      return (o.r === 0 || o.r === 1 || o.r === 2) && typeof o.left === 'boolean' ? { t: 'duelEnd', r: o.r, left: o.left } : null;
     default:
       return null;
   }

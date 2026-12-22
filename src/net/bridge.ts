@@ -23,7 +23,47 @@ export const bridge = {
   say: (_k: SayKind, _i: number): void => {},
   /** Report a player to the teacher (set by the network code). */
   flag: (_id: number): void => {},
+  /** Duels (set by the network code): challenge a player, answer a challenge, answer a question, give up. */
+  duel: (_id: number, _bet: number): void => {},
+  duelReply: (_yes: boolean): void => {},
+  duelPick: (_i: number): void => {},
+  duelQuit: (): void => {},
+  /** Add (or take away) coins in the open save: the duel's bets (set by the network code). */
+  coins: (_delta: number): void => {},
+  /** In a monster battle: challenges are turned down by themselves (set by the network code). */
+  inBattle: (): boolean => false,
 };
+
+/** The duel ended without word from the server (connection lost): call it a tie, so the bet comes back. */
+export function duelLost(): void {
+  const d = useNet.getState().duel;
+  if (!d || d.phase !== 'on') return;
+  bridge.coins(d.bet);
+  useNet.setState({ duel: { ...d, phase: 'over', r: 2, left: false, lost: true } });
+}
+
+/** A duel challenge sent to this player. */
+export interface DuelAsk { id: number; name: string; bet: number; at: number }
+/** This player's duel, from sending the challenge to the result. */
+export interface DuelView {
+  foe: number;
+  name: string;
+  bet: number;
+  /** waiting: challenge sent; on: playing; no: it didn't start (`why`, a DUEL_NO value); over: finished (`r`, a DUEL_END value). */
+  phase: 'waiting' | 'on' | 'no' | 'over';
+  why?: number;
+  r?: number;
+  left?: boolean;
+  /** The connection was lost mid-duel: bets returned. */
+  lost?: boolean;
+  hp: [number, number];
+  /** The current question: whose turn, the question id, the order of its options, when it was asked. */
+  turn?: { mine: boolean; q: string; o: number[]; ms: number; at: number };
+  /** The answer to the current question, once given: place picked (-1 = time ran out) and the right place. */
+  hit?: { mine: boolean; pick: number; c: number };
+  /** Last time the server said anything about this duel (for the lost-connection check). */
+  seen: number;
+}
 
 /** id 0 is the player themself (the server's ids start at 1). */
 export const ME = 0;
@@ -56,9 +96,13 @@ export interface NetState {
   world: boolean;
   /** The world-screen connection, while world mode is on. 'full': every shard of this screen is busy. */
   worldStatus: 'off' | 'connecting' | 'online' | 'full';
+  /** A duel challenge waiting for this player's answer. */
+  ask: DuelAsk | null;
+  /** This player's duel (or challenge), until they close the result. */
+  duel: DuelView | null;
 }
 
-export const useNet = create<NetState>(() => ({ status: 'off', people: [], says: {}, muted: false, hidden: [], open: null, reported: [], removed: false, goal: null, goalHit: false, world: false, worldStatus: 'off' }));
+export const useNet = create<NetState>(() => ({ status: 'off', people: [], says: {}, muted: false, hidden: [], open: null, reported: [], removed: false, goal: null, goalHit: false, world: false, worldStatus: 'off', ask: null, duel: null }));
 
 /** A new goal figure, from the server. Crossing the target sets off the celebration. */
 export function publishGoal(goal: Goal): void {

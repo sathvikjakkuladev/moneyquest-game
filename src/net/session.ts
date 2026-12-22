@@ -16,6 +16,7 @@ import { startBackupSync } from './backup.ts';
 import { api } from './api.ts';
 import type { Membership } from '../core/save.ts';
 import { startSync } from './sync.ts';
+import { bandIndex, HEARTS } from './duel.ts';
 
 let conn: ClassConnection | null = null;
 let key = '';
@@ -103,9 +104,10 @@ function check(): void {
     else if (!asGuest) useNet.setState({ status: 'off', world: false });
   }
   syncWorld();
-  if (s && world) world.setLook(wireLook(s, kind === 'battle'));
+  const busy = kind === 'battle' || useNet.getState().duel?.phase === 'on';
+  if (s && world) world.setLook(wireLook(s, busy));
   if (!conn || !s) return;
-  const look = wireLook(s, kind === 'battle');
+  const look = wireLook(s, busy);
   conn.setLook(look);
   world?.setLook(look);
   if (kind === 'world') conn.report({ s: '', x: 0, y: 0, f: 0, moving: false });
@@ -140,6 +142,32 @@ export function startMultiplayer(): void {
   };
   bridge.say = (k, i) => void ((conn ? conn.say(k, i) : true) && world?.say(k, i));
   bridge.flag = (id) => (id < 0 ? world?.flag(-id) : conn?.flag(id)); // world players have negative ids
+  // Duels go over the connection the other player is on (world players have negative ids).
+  const band = () => bandIndex(openSlot()?.band ?? 'K-5');
+  const via = () => {
+    const d = useNet.getState().duel, a = useNet.getState().ask;
+    const id = d && (d.phase === 'waiting' || d.phase === 'on') ? d.foe : (a?.id ?? 0);
+    return id < 0 ? world : conn;
+  };
+  bridge.duel = (id, bet) => {
+    const c = id < 0 ? world : conn;
+    if (!c) return;
+    useNet.setState({ open: null, duel: { foe: id, name: bridge.remotes.get(id)?.name ?? 'A player', bet, phase: 'waiting', hp: [HEARTS, HEARTS], seen: Date.now() } });
+    c.duel(id, bet, band());
+  };
+  bridge.duelReply = (yes) => {
+    via()?.duelReply(yes, band());
+    if (!yes) useNet.setState({ ask: null });
+  };
+  bridge.duelPick = (i) => via()?.duelPick(i);
+  bridge.duelQuit = () => via()?.duelQuit();
+  bridge.coins = (delta) => {
+    if (!delta) return;
+    useSave.getState().edit((x) => ({ ...x, progress: { ...x.progress, coins: Math.max(0, x.progress.coins + delta) } }));
+  };
+  bridge.inBattle = () => useSession.getState().scene?.kind === 'battle';
+  // Show the ⚔ over this player while they duel.
+  useNet.subscribe((n, p) => n.duel?.phase !== p.duel?.phase && check());
   useSave.subscribe(check);
   useSession.subscribe(check);
   check();

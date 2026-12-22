@@ -10,6 +10,7 @@ import { SAY_HISTORY } from '../../src/net/says.ts';
 import { WORLD_VISIBLE } from '../../src/net/world.ts';
 import type { Conn, Out, ReportOut, Said } from './hub.ts';
 import { MAX_STRIKES, RATES } from './hub.ts';
+import { Duels } from './duels.ts';
 
 export interface WConn extends Conn {
   classId: string;
@@ -22,6 +23,7 @@ export interface WorldMember { id: string; class_id: string; name: string; muted
 export class WorldHub {
   conns = new Map<number, WConn>();
   dirty = new Set<number>();
+  duels = new Duels();
   private next = 1;
   readonly screen: string;
 
@@ -117,6 +119,16 @@ export class WorldHub {
         report: { targetMemberId: target.memberId, targetClassId: target.classId, history: target.said.map(([k, i, at, s]) => ({ kind: k === 'e' ? 'emote' : 'phrase', i, at, screen: s })) },
       };
     }
+    if (msg.t === 'duel' || msg.t === 'duelReply' || msg.t === 'duelPick' || msg.t === 'duelQuit') {
+      if (!take(c.other, now, RATES.other[0], RATES.other[1])) return strike();
+      if (msg.t === 'duel') {
+        const t = this.conns.get(msg.id);
+        return { out: this.duels.challenge(pid, msg.id, msg.bet, msg.g, now, !!t && c.sees.includes(t.pid) && !t.b && !c.b) };
+      }
+      if (msg.t === 'duelReply') return { out: this.duels.reply(pid, msg.yes, msg.g, now) };
+      if (msg.t === 'duelPick') return { out: this.duels.pick(pid, msg.i, now) };
+      return { out: this.duels.quit(pid) };
+    }
     if (!take(c.other, now, RATES.other[0], RATES.other[1])) return strike();
     Object.assign(c, { a: undefined, pl: undefined }, pickLook(msg));
     return { out: this.viewersOf(pid).map((to) => ({ to, msg: { t: 'look' as const, id: pid, ...pickLook(c) } })) };
@@ -129,7 +141,7 @@ export class WorldHub {
   /** A connection closed: those who saw it hear it left, and may now see someone else instead. */
   leave(pid: number): Out[] {
     if (!this.conns.has(pid)) return [];
-    const gone: Out[] = this.viewersOf(pid).map((to) => ({ to, msg: { t: 'leave', id: pid } }));
+    const gone: Out[] = [...this.duels.leave(pid), ...this.viewersOf(pid).map((to) => ({ to, msg: { t: 'leave' as const, id: pid } }))];
     this.conns.delete(pid);
     this.dirty.delete(pid);
     for (const v of this.conns.values()) v.sees = v.sees.filter((id) => id !== pid);

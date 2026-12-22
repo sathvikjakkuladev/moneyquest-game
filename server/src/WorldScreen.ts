@@ -7,6 +7,7 @@ import { BATCH_MS, CLOSE, MAX_MESSAGE, parseClient } from '../../src/net/protoco
 import { SHARD_CAP, worldName } from '../../src/net/world.ts';
 import { sha256 } from './crypto.ts';
 import type { Env } from './env.ts';
+import { TICK_MS } from './duels.ts';
 import type { Out } from './hub.ts';
 import type { WConn } from './worldHub.ts';
 import { WorldHub } from './worldHub.ts';
@@ -22,6 +23,7 @@ const HELLO_TIMEOUT_MS = 5000;
 export class WorldScreen extends DurableObject<Env> {
   hub: WorldHub | null = null;
   timer: ReturnType<typeof setTimeout> | null = null;
+  duelTimer: ReturnType<typeof setTimeout> | null = null;
 
   constructor(ctx: DurableObjectState, env: Env) {
     super(ctx, env);
@@ -108,6 +110,7 @@ export class WorldScreen extends DurableObject<Env> {
         .run();
     }
     if (hub.dirty.size && !this.timer) this.timer = setTimeout(() => this.flush(), BATCH_MS);
+    this.duelTick();
   }
 
   override async webSocketClose(ws: WebSocket, code: number): Promise<void> {
@@ -138,6 +141,16 @@ export class WorldScreen extends DurableObject<Env> {
       this.send(this.hub.leave(a.pid));
       this.saveAll();
     }
+  }
+
+  /** Duels need timeouts (unanswered challenges and questions): tick while any are going on. */
+  private duelTick(): void {
+    if (this.duelTimer || !this.hub?.duels.active) return;
+    this.duelTimer = setTimeout(() => {
+      this.duelTimer = null;
+      if (this.hub) this.send(this.hub.duels.tick(Date.now()));
+      this.duelTick();
+    }, TICK_MS);
   }
 
   private flush(): void {

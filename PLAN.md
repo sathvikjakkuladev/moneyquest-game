@@ -1067,6 +1067,23 @@ with the CSV bank), joined to the imported bank in `src/data/bank.ts`. Battle po
 The Money Check forms are unchanged. **AI-written drafts: Sathvik to review** (the note in the file
 says so). Saves need no migration: a pool's bag picks up the new questions when it next refills.
 
+### Duels (done 2026-12-22)
+
+Players asked to fight each other. Tap another player's name tag (a classmate, or anyone in the open
+world) → "Challenge to a duel" with a bet of 0 (for fun), 10, 25, 50 or 100 coins (decided by the
+user: turn-based, coins bet). The other player has 20 s to accept (only if they have the coins).
+Each has 3 hearts; they take turns, each answering a question from their own grade band (battle
+questions, Money Check held out), 20 s per question; a right answer takes one of the other's hearts.
+Both see every question, the right answer and its explanation. First to 0 hearts loses; after 20
+questions the one with more hearts wins (equal: a tie). Giving up or leaving loses. Both bets go in
+when the duel starts; the winner gets both, a tie returns each bet; if the connection is lost
+mid-duel the bet comes back. The server (`server/src/duels.ts`, used by both the class room and world
+screens) picks the questions and checks the answers; coins stay in each game's save, so no save
+change. Rules and timings: `src/net/duel.ts`; UI: `src/ui/Duel.tsx`; wire messages `duel*` in
+`protocol.ts` (no free text). Players can't walk while a challenge or duel is open, and show ⚔ to
+others while dueling. Tests: `server/test/duel.test.ts`, `tests/e2e/duel.spec.ts` (MP_E2E).
+**Needs the server deployed** (an older server ignores challenges; the game stops waiting after 25 s).
+
 ## 12. The assets_v2 rebuild (started 2026-11-16)
 
 The pixel art is being replaced by the `assets_v2` set (bold vector cartoon, "Style A"). The prompt
